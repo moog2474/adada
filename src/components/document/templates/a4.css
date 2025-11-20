@@ -1,0 +1,106 @@
+.request-info{
+  font-size:13pt;
+  position: relative;
+  /* text-align: justify; */
+  /* word-break: break-all; */
+  color: #109cee;;
+  overflow-wrap: anywhere;
+}
+
+.org-logo{
+  width: 3cm;
+  /* filter: sepia(100%) hue-rotate(170deg) brightness(1.3); */
+  /* filter: sepia(100%) invert(100%); */
+}
+
+.org-name{
+  font-size: 14pt;
+  text-align: center;
+  color: #109cee;
+  text-transform: uppercase;
+}
+
+.org-address{
+  font-size:11pt;
+  text-align: justify;
+  word-break: break-all;
+  color: #109cee;
+}
+
+.brief-explanation{
+  font-size:12pt;
+  text-align: center;
+}
+
+.request-document{
+    padding-top: 2cm;
+    padding-right: 1.5cm;
+    font-family: 'Times New Roman', Times, serif;
+    padding-left: 3cm;
+    text-align: justify;
+    padding-bottom: 2cm;
+}
+
+.request-approve{
+  font-size: 14pt;
+  text-align: end;
+  width:inherit;
+  text-transform: uppercase;
+}
+
+.request-note{
+  font-size: 12pt;
+  text-align: justify;
+  min-height: 10cm;
+}
+
+.request-code{
+  border-bottom: 1px solid #109cee;;
+  padding-bottom: 0.03em;
+}
+
+.request-date{
+  border-bottom: 1px solid #109cee;;
+  padding-bottom: 0.03em;
+}
+
+  page {
+    /* background: rgb(253,253,255); */
+    background: rgb(253,253,255);
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 0.5cm;
+    box-shadow: 0 0 0.5cm rgba(60,128,255,0.1);
+    width: 21cm;
+    height: 27.7cm;
+  }
+  page[size="A4"] {  
+    width: 21cm;
+    height: 29.7cm; 
+  }
+  page[size="A4"][layout="landscape"] {
+    width: 29.7cm;
+    height: 21cm;  
+  }
+  page[size="A3"] {
+    width: 29.7cm;
+    height: 42cm;
+  }
+  page[size="A3"][layout="landscape"] {
+    width: 42cm;
+    height: 29.7cm;  
+  }
+  page[size="A5"] {
+    width: 14.8cm;
+    height: 21cm;
+  }
+  page[size="A5"][layout="landscape"] {
+    width: 21cm;
+    height: 14.8cm;  
+  }
+
+  @media print {
+    page {
+      size: A4 landscape;
+    }
+  }

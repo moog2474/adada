@@ -1,0 +1,60 @@
+.wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(245px , 1fr));
+}
+
+.wrapper > div:last-child {
+    grid-column: 2 / span 4;
+}
+
+.row {
+    padding-top: 50px!important;
+}
+
+.actionType {
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.actionType p {
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+    padding: 7px 12px 7px 12px;
+    margin-bottom: 0;
+}
+
+.green {
+    background-color: #50C687;
+}
+
+.red {
+    background-color: #F66160;
+}
+
+.search {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    margin: 20px -40px 20px 0;
+}
+
+.search .searchText {
+    font-weight: bold;
+    border: 1px solid var(--base-grey-color);
+}
+
+@media only screen and (max-width: 1268px) {
+    .wrapper > div:last-child {
+        grid-column: 1;
+    }
+}
+
+.fileUploaderButton {
+    display:flex;
+}
+.fileUploaderText {
+    white-space: nowrap;
+    padding-right: 10px;
+}

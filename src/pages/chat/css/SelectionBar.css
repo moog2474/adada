@@ -1,0 +1,62 @@
+
+.selection-bar-header {
+    padding: 1rem 0.3rem 0.3rem 1rem;
+    /*cursor: pointer;*/
+}
+
+.selection-bar-org-list {
+    margin-top: 1rem;
+    height: 40rem;
+    align-items: center;
+    overflow-y: auto;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.selection-bar-org-list::-webkit-scrollbar {
+    width: 0.3rem;
+}
+
+.selection-bar-org-list::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.2);
+    border-radius: 0.3rem;
+    /*background-color: grey;*/
+}
+
+.selection-bar-org-list::-webkit-scrollbar-thumb {
+    border-radius: 0.3rem;
+    background-color: var(--active-blue-color);
+    /*-webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.5);*/
+}
+
+.selection-bar-specific-org {
+    /*height: 5rem;*/
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    padding: 1rem;
+    overflow: hidden;
+    /*border-bottom: 1px solid var(--active-blue-color);*/
+    margin-bottom: 0.4rem;
+}
+
+.selection-bar-specific-org:hover {
+    background-color: var(--active-blue-color);
+    color: white;
+}
+
+.selection-bar-active {
+    background-color: var(--active-blue-color);
+    color: white !important;
+}
+
+@media screen and (max-width: 1380px) {
+    .selection-bar-org-list {
+        height: 14rem;
+    }
+}
+
+@media screen and (max-width: 830px) {
+    .selection-bar-org-list {
+        height: 5rem;
+    }
+}

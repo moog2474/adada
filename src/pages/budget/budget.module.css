@@ -1,0 +1,43 @@
+.budgetWrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+}
+.secondWrap {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+}
+
+.middleComponentText {
+    font-size: 15px;
+    line-height: 1.1;
+}
+
+.emptyText {
+    text-align: center;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.emptyText p {
+    font-size: 14px;
+}
+
+.noDataImg {
+    margin-right: 20px;
+    width: 200px;
+}
+
+@media only screen and (max-width: 1315px){
+    .third {
+        grid-column: span 2 / auto;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .third {
+        grid-column: span 1 / auto;
+    }
+}

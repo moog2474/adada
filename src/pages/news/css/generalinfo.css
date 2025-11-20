@@ -1,0 +1,12 @@
+.news-form-submit-btn2{
+    background-color: #3CD860;
+    color: white;
+    outline: none;
+    padding: 0.5rem 1.5rem;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+.news-form-submit-btn2:hover{
+    background-color: #34ba53;
+}

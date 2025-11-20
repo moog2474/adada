@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Google Tag Manager -->
+    <script>
+      ;(function (w, d, s, l, i) {
+        w[l] = w[l] || []
+        w[l].push({"gtm.start": new Date().getTime(), event: "gtm.js"})
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : ""
+        j.async = true
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl
+        f.parentNode.insertBefore(j, f)
+      })(window, document, "script", "dataLayer", "GTM-T5K7BSR2")
+    </script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1453b5" />
+    <meta name="OPENGOV" content="OPENGOV" />
+
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <link rel="shortcut icon" href="%PUBLIC_URL%/ogCircleIcon.ico" />
+    <!--
+      Notice the use of %PUBLIC_URL% in the tags above.
+      It will be replaced with the URL of the `public` folder during the build.
+      Only files inside the `public` folder can be referenced from the HTML.
+
+      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
+      work correctly both with client-side routing and a non-root public URL.
+      Learn how to configure a non-root public URL by running `npm run build`.
+    -->
+
+    <style id="exportStyle">
+      [lcn="main-team"] > rect {
+        fill: #387fd1;
+        stroke-width: 1;
+        stroke: #dddddd;
+      }
+
+      [lcn="main-team"] > text {
+        /*fill: #000000;*/
+      }
+
+      .main-team > rect {
+        fill: #f2f2f2;
+        fill-opacity: 0;
+        stroke-width: 1;
+        stroke: #aaaaaa;
+      }
+
+      .main-team > text {
+        fill: #000000;
+      }
+      [lcn="sales-team"] > rect {
+        fill: #816ee6;
+        stroke-width: 1;
+        stroke: #dddddd;
+      }
+
+      [lcn="sales-team"] > text {
+        /*fill: #000000;*/
+      }
+
+      .sales-team > rect {
+        fill: #f2f2f2;
+        fill-opacity: 0;
+        stroke-width: 1;
+        stroke: #aaaaaa;
+      }
+
+      .sales-team > text {
+        fill: #000000;
+      }
+
+      [lcn="top-management"] > rect {
+        fill: #1020ff;
+        stroke-width: 0;
+      }
+
+      [lcn="top-management"] > text {
+        /*fill: #000000;*/
+      }
+
+      .top-management > rect {
+        fill: #f2f2f2;
+        /*stroke-width: 0;*/
+        fill-opacity: 0;
+        stroke-width: 1;
+        ry: 20px;
+        rx: 20px;
+        stroke: #aaaaaa;
+      }
+
+      .top-management > text {
+        fill: #000000;
+      }
+
+      [lcn="top-management"] > text,
+      .assistant > text {
+        fill: #ffffff;
+      }
+
+      [lcn="top-management"] circle,
+      [lcn="assistant"] {
+        fill: #aeaeae;
+      }
+    </style>
+    <title>OpenGov</title>
+  </head>
+  <body class="dx-viewport">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-T5K7BSR2"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <div id="root"></div>
+  </body>
+</html>

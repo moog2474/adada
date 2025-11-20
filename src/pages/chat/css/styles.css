@@ -1,0 +1,220 @@
+:root {
+    --glass-morph-background: rgba(255,255,255,0.2);
+    --glass-morph-blur: blur(20px);
+    --glass-morph-border: 1px solid rgba(255,255,255,0.1);
+    --border-radius: 0.3rem;
+}
+
+.mainContext {
+    width: 95%;
+    background-color: #1453b5;
+    /*background-image: url('');*/
+    /*height: 48rem;*/
+    padding: 1rem;
+    border-radius: var(--border-radius);
+    margin: 1.5rem auto auto 2rem;
+}
+
+.chatField {
+    width: 96%;
+    margin: auto;
+    height: 46rem;
+    border-radius: var(--border-radius);
+    padding: 1rem;
+}
+
+.chatHeader {
+    color: white;
+    font-weight: 300;
+    display: flex;
+    justify-content: center;
+    border-radius: var(--border-radius);
+    height: 3rem;
+    text-align: center;
+    background: var(--glass-morph-background);
+    backdrop-filter: var(--glass-morph-blur);
+    border: var(--glass-morph-border);
+}
+
+.mainField {
+    margin-top: 2rem;
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    /*grid-auto-rows: 280px;*/
+    align-items: flex-start;
+    color: white;
+}
+
+.chat-active {
+    background-color: white;
+    color: #1453b5;
+    font-weight: 500;
+    transform: translateX(0.6rem);
+}
+
+.chat-active::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-radius: 0 0.3rem 0.3rem  0;
+    height: 100%;
+    width: 0.4rem;
+    background-color: #3DB2FF;
+}
+
+.activeDropDown::after {
+    content: '';
+    position: absolute;
+    top: 0.3rem;
+    right: 0.5rem;
+    height: 0.7rem;
+    width: 0.7rem;
+    border-radius: 50%;
+    background-color: #77D970;
+}
+
+.secondDropDown {
+    margin-top: 1rem;
+}
+
+.secondDropDown::after {
+    content: '';
+    position: absolute;
+    top: 0.3rem;
+    right: 0.5rem;
+    height: 0.7rem;
+    width: 0.7rem;
+    border-radius: 50%;
+    background-color: #FF5C58;
+}
+
+.dropDownList {
+    padding: 1rem;
+    border-radius: var(--border-radius);
+    background: var(--glass-morph-background);
+    backdrop-filter: var(--glass-morph-blur);
+    border: var(--glass-morph-border);
+    height: 19rem;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.dropDownList::-webkit-scrollbar {
+    width: 0.4rem;
+}
+
+.dropDownList::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 6px rgba(255,255,255, 0.8);
+    border-radius: 0.3rem;
+    /*background-color: grey;*/
+}
+
+.dropDownList::-webkit-scrollbar-thumb {
+    border-radius: 0.3rem;
+    background-color: #1453b5;
+    /*-webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.5);*/
+}
+
+.chat-user {
+    cursor: pointer;
+    padding: 0.4rem;
+    margin: 0.4rem;
+    transition: all 0.3s;
+    border-radius: 0.3rem;
+}
+
+.chat-user:hover {
+    background-color: white;
+    color: #1453b5;
+}
+
+.chat-box {
+    padding: 1rem;
+    border-radius: var(--border-radius);
+    background: var(--glass-morph-background);
+    backdrop-filter: var(--glass-morph-blur);
+    border: var(--glass-morph-border);
+    height: 39rem;
+}
+
+@media screen and (min-width: 1030px){
+    .chat-box {
+        grid-column: span 2 / auto;
+    }
+}
+
+.chat-message-display {
+    border-radius: var(--border-radius);
+    background: rgba(255,255,255,0.2);
+    padding: 1rem;
+    width: 94%;
+    margin: 1rem auto;
+    height: 30rem;
+    overflow-y: auto;
+}
+
+@media screen and (max-width: 724px) {
+    .dropDownList {
+        height: 9rem;
+        padding-top: 0.1rem;
+    }
+
+    .chat-message-display {
+        height: 9rem;
+    }
+
+
+    .chat-box {
+        height: 18rem;
+    }
+}
+
+.chat-message-display::-webkit-scrollbar {
+    width: 0.4rem;
+}
+
+.chat-message-display::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 6px rgba(255,255,255, 0.8);
+    border-radius: 0.3rem;
+    /*background-color: grey;*/
+}
+
+.chat-message-display::-webkit-scrollbar-thumb {
+    border-radius: 0.3rem;
+    background-color: #1453b5;
+    /*-webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.5);*/
+}
+
+.send-container {
+    width: 94%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.chat-text-input {
+    width: 80%;
+    border: 0;
+    border-radius: 0.3rem;
+    padding: 0.4rem 0.4rem 0.4rem 1rem;
+}
+
+.chat-text-input:focus {
+    border: 0;
+    outline: none;
+}
+
+.chat-submit-button {
+    background-color: #1453b5;
+    margin-left: 0.4rem;
+    color: white;
+    /*border: 1px solid white;*/
+    border-radius: 0.5rem;
+    border: 0;
+    padding: 0.3rem;
+    width: 3rem;
+    cursor: pointer;
+}
+

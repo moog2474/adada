@@ -1,0 +1,221 @@
+
+:root {
+    --glass-morph-background: rgba(50,50,50,0.2);
+    --glass-morph-blur: blur(10px);
+    --base-green-text-color: #3CD860;
+    --base-red-text-color: #e12c31;
+}
+
+.file-layout {
+    border-radius: 1rem;
+    /*background-color: gray;*/
+    /*background-image: url("../../../assets/imgs/undsenHuuli-1.png");*/
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    text-decoration: none;
+    z-index: 1;
+}
+
+.law-file-description {
+    color: white;
+    overflow-y: auto;
+    overflow-x: hidden;
+    height: 30%;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    border-radius: 0 0 1rem 1rem;
+    background: var(--glass-morph-background);
+    backdrop-filter: var(--glass-morph-blur);
+    transition: all 0.3s;
+    padding: 1rem 1.5rem 0.5rem 1.5rem;
+    font-size: 0.9rem;
+}
+
+/*.law-file-description {*/
+/*    height: 41%;*/
+/*}*/
+
+.law-file-description-small {
+    min-height: 44%;
+}
+
+/*.file-layout:hover .law-file-description {*/
+/*    height: 50%;*/
+/*}*/
+
+.law-file-description::-webkit-scrollbar {
+    width: 0.4rem;
+}
+
+.law-file-description::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 6px rgba(255,255,255, 0);
+    border-radius: 0.3rem;
+    /*background-color: grey;*/
+}
+
+.law-file-description::-webkit-scrollbar-thumb {
+    border-radius: 0.3rem;
+    background-color: #ECEFFE;
+    /*-webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.5);*/
+}
+
+.law-file-title-description {
+    font-size: 1rem;
+    font-family: sans-serif;
+    font-weight: 600;
+    padding: 1rem;
+    align-items: center;
+    /*background-color: red;*/
+    height: 100%;
+    overflow: hidden;
+    color: white;
+    background: var(--glass-morph-background);
+    border-radius: 1rem;
+}
+
+.law-file-small-text {
+    font-size: 12px;
+}
+
+.specifier-text-green {
+    color: var(--base-green-text-color);
+    font-weight: 500;
+    margin-left: 10px;
+    font-size: 14px;
+}
+
+.active-green {
+    color: var(--base-green-text-color);
+}
+
+ .inactive-red {
+     color: var(--base-red-text-color);
+ }
+
+ .enforced {
+     font-weight: 700;
+     margin-left: 10px;
+     font-size: 11px;
+     /*border: 1px solid var(--active-blue-color);*/
+     background-color: #fff;
+     padding: 4px 9px;
+     border-radius: 20px;
+ }
+
+.white-bold-text {
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.law-edit-btn {
+    z-index: 1000;
+    padding: 0.2rem;
+    margin-top: -30px;
+    position: absolute;
+    width: 40px;
+    transform: translateX(20px);
+    font-size: 1.8rem;
+    min-width: 4.4rem;
+    cursor: pointer;
+}
+
+.law-edit-btn:hover {
+    font-size: 1.9rem;
+}
+
+.law-edit-btn-sm {
+    font-size: 1.5rem;
+    transform: translateX(30px);
+}
+
+.law-edit-btn-sm:hover {
+    font-size: 1.7rem;
+}
+
+.edit-btn-div {
+    display: flex;
+    justify-content: end;
+}
+
+.remove-file-btn {
+    border-radius: 200px;
+    /*border: 1px solid #000;*/
+    border: none;
+    height: 30px;
+    color: white;
+    letter-spacing: 1px;
+    width: 110px;
+    position: absolute;
+    top: 81.5%;
+    left: 33%;
+    transform: translate(-50%, -50%);
+    background-color: #ce312c;
+    transition: 200ms;
+}
+
+.remove-file-btn:hover {
+    background-color: #d51e15;
+    transform: translate(-50%, -45%);
+}
+
+.submit-law-btn {
+    background-color: #4ab44a;
+    border-radius: 200px;
+    width: 100px;
+    color: white;
+    height: 30px;
+    border: none;
+    transition: 100ms;
+    letter-spacing: 1px;
+    font-family: "Helvetica Neue", "Segoe UI", helvetica, verdana, sans-serif;
+}
+
+.submit-law-btn:active {
+    transform: translateY(2px);
+}
+
+.submit-law-btn:hover {
+    background-color: #30b930;
+    transform: translateY(1px);
+}
+
+.submit-law-btn-div {
+    display: flex;
+    justify-content: center;
+    margin-top: 160px;
+}
+
+.upload-file {
+    position: absolute;
+    top: 69%; /* nice */
+    left: 60%;
+    transform: translate(-50%, -50%);
+    margin-top: 70px;
+}
+
+.num-icon {
+    margin-bottom: -5px;
+    font-size: 1.2rem;
+}
+
+.link-icon {
+    font-size: 0.9rem;
+    transition: 100ms;
+    color: #fff;
+}
+
+.link-icon:hover {
+    transform: translateY(1px);
+}
+
+.star {
+    color: red;
+}
+
+.law-form-title {
+    text-align: center;
+    padding-bottom: 20px;
+}

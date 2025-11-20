@@ -1,0 +1,26 @@
+@use "../../../variables.scss" as *;
+
+.task-form {
+  min-height: 250px;
+}
+
+.task-form-details {
+  min-height: 250px;
+}
+
+.ant-progress-text {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.textArea{
+  position: relative;
+}
+
+.char-counter{
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  color: gray;
+  font-size: 12px;
+}

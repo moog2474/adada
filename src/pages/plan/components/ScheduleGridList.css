@@ -1,0 +1,11 @@
+.dx-toolbar .dx-icon {
+    color: #1a1976;
+}
+
+.ant-steps-item-process>.ant-steps-item-container>.ant-steps-item-icon {
+    background: #3daa75 !important;
+}
+
+.ant-steps-item-process .ant-steps-item-icon {
+    border-color: #3daa75 !important;
+}

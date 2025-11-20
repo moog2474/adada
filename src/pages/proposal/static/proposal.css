@@ -1,0 +1,272 @@
+:root {
+    --text-color: #2E4765;
+    --lightText-color: #70869E;
+}
+
+.projectsMinistryTabPanel .dx-tab {
+    padding: 5px 10px !important;
+}
+
+.projectsMinistryTabPanel .dx-tabpanel,
+.projectsMinistryTabPanel .dx-tabpanel-tabs,
+.projectsMinistryTabPanel .dx-tabs-expanded {
+    border: none;
+}
+
+.projectsMinistryTabPanel .my-2 {
+    margin-top: 0rem !important;
+    margin-bottom: 0rem !important;
+}
+
+.projectsMinistryTabPanel .dx-grandtotal {
+    background-color: white !important;
+}
+
+.projectsMinistryTabPanel .custom-stuff {
+    background: white;
+    min-width: fit-content;
+    text-align: center;
+    padding: 5px;
+    border-radius: 20px;
+    font-size: 25px;
+}
+
+.projectsMinistryTabPanel .dx-tab {
+    border-radius: 1rem !important;
+    border-bottom-left-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    margin: 1rem 2rem !important;
+    text-transform: uppercase !important;
+    font-weight: bold;
+
+}
+
+.projectsMinistryTabPanel .dx-pivotgrid-area td {
+    color: #2E4765 !important;
+}
+
+.projectsMinistryTabPanel .dx-pivotgrid .dx-area-description-cell {
+    background-color: white !important;
+}
+
+.projectsMinistryTabPanel .dx-datagrid-headers {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+}
+
+.projectsMinistryTabPanel .dx-tab-text {
+    vertical-align: middle;
+    line-height: 2rem !important;
+    font-size: 13px !important;
+    color: rgba(0, 0, 0, 0.354)
+}
+
+.projectsMinistryTabPanel .dx-tab-selected .dx-tab-content .dx-tab-text {
+    color: #2E4765
+}
+
+.projectsMinistryTabPanel .dx-tabpanel>.dx-tabpanel-tabs .dx-tab {
+    width: 33% !important;
+    display: block;
+    margin: 0 !important;
+}
+
+.projectsMinistryTabPanel .proposalByPurpose .dx-tabpanel>.dx-tabpanel-tabs .dx-tab {
+    width: 49% !important;
+    display: block;
+    margin: 0 !important;
+}
+
+.projectsMinistryTabPanel .dx-tabpanel>.dx-tabpanel-tabs {
+    display: flex !important;
+    border: none !important;
+}
+
+.projectsMinistryTabPanel .dx-tabpanel>.dx-tabpanel-tabs .dx-tab {
+    width: 140px;
+    -webkit-box-shadow: inset 0 0px, inset 0 0px #e8eaeb;
+    box-shadow: inset 0 0px, inset 0 0px #e8eaeb;
+}
+
+.projectsMinistryTabPanel .dx-tabpanel.dx-state-focused>.dx-tabpanel-tabs .dx-tab {
+    -webkit-box-shadow: inset 0 0px, inset 0 0px #7ab8eb !important;
+    box-shadow: inset 0 0px, inset 0 0px #7ab8eb !important;
+}
+
+.projectsMinistryTabPanel .dx-tabs-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.projectsMinistryTabPanel .dx-pivotgrid .dx-pivotgrid-border .dx-filter-header {
+    border-top: none !important;
+}
+
+.projectsMinistryTabPanel .dx-pivotgrid .dx-pivotgrid-border .dx-filter-header {
+    border-right: none !important;
+}
+
+.projectsMinistryTabPanel .dx-pivotgrid .dx-pivotgrid-border .dx-filter-header {
+    border-left: none !important;
+}
+
+.projectsMinistryTabPanel .dx-datagrid-group-panel .dx-group-panel-item {
+    /* color: #788EA4 !important; */
+    border: none !important;
+    margin-left: 2rem !important;
+    margin-top: .5rem !important;
+    font-size: 1rem !important;
+}
+
+.projectsMinistryTabPanel .dx-tab-content {
+    margin: 0;
+}
+
+.projectsMinistryTabPanel .dx-tabpanel .dx-multiview-wrapper {
+    border: none !important;
+    border-radius: 2rem !important;
+    border-top-left-radius: 0 !important;
+    border-top-right-radius: 0 !important;
+}
+
+.projectsMinistryTabPanel .dx-tab-selected {
+    background-color: white !important;
+    color: black !important;
+}
+
+.projectsMinistryTabPanel .dx-tabpanel>.dx-tabpanel-tabs .dx-tab.dx-tab-selected .dx-tab-content {
+    color: black !important;
+}
+
+.projectsMinistryTabPanel .dx-datagrid-borders>.dx-datagrid-rowsview {
+    border: none !important;
+}
+
+.projectsMinistryTabPanel .dx-tabpanel>.dx-tabpanel-tabs .dx-tabs {
+    -webkit-box-shadow: none !important;
+}
+
+.projectsMinistryTabPanel .dx-datagrid-rowsview .dx-row.dx-group-row:not(.dx-row-focused) {
+    color: #788EA4;
+
+}
+
+.projectsMinistryTabPanel .dx-datagrid-borders>.dx-datagrid-total-footer {
+    border-left: none !important;
+    border-right: none !important;
+}
+
+.projectsMinistryTabPanel .dx-datagrid-borders>.dx-datagrid-total-footer {
+    border-bottom: none !important;
+}
+
+.projectsMinistryTabPanel .dx-tabpanel>.dx-tabpanel-tabs .dx-tab.dx-tab-selected {
+    -webkit-box-shadow: inset 0 0px #e8eaeb, inset 0 0 #e8eaeb, inset 0 0 #e8eaeb !important;
+    box-shadow: inset 0 0 #e8eaeb, inset 0 0 #e8eaeb, inset 0 0 #e8eaeb !important;
+}
+
+.projectsMinistryTabPanel.ministry .dx-tabs-wrapper {
+    border-radius: 1rem !important;
+}
+
+.projectsMinistryTabPanel .dx-pivotgrid-fields-container .dx-area-field-content {
+    word-wrap: break-word !important;
+    white-space: normal !important;
+}
+
+.projectsMinistryTabPanel .custom-stuff:hover {
+    transform: translateY(2px);
+    transition: 50ms;
+}
+
+.projectsMinistryTabPanel .custom-stuff:active {
+    border: 1px solid black;
+}
+
+.projectsMinistryTabPanel .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    grid-gap: 2rem;
+}
+
+.proposal-home {
+    font-family: 'Segoe UI';
+}
+
+.timeline {
+    position: relative;
+}
+
+.timeline-container
+{
+    display: flex;
+    justify-content: space-between;
+    z-index: 10;
+}
+
+.timeline-stepcard{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.timeline-step-deadline {
+    text-align: center;
+    color: #003696;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.timeline-step-title {
+    text-align: center;
+    font-size: 1rem;
+}
+
+.dot-border {
+    height: 4rem;
+    width: 4rem;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+    padding: 5px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 1rem;
+    z-index: 9;
+}
+
+.dot-border:hover{
+    transform: scale(1.2);
+    transition: all 1s;
+}
+
+.timeline-dot {
+    height: 3rem;
+    width: 3rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(215deg, rgba(238,174,202,1), rgba(148,187,233,1));
+}
+
+.timeline-hr-line {
+   background-color: rgb(154, 152, 152);
+   z-index: 1;
+   position: absolute;
+   width: 95%;
+   bottom: 2rem;
+   right: 2rem;
+}
+
+@media only screen and (max-width: 630px) {
+    .timeline-hr-line {
+        bottom: 5.5rem;
+    }
+}

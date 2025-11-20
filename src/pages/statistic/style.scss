@@ -1,0 +1,73 @@
+.statistics .dx-treeview-item-without-checkbox.dx-state-selected > .dx-treeview-item,
+.structureTreeList .dx-treeview-item-without-checkbox.dx-state-selected > .dx-treeview-item
+{
+  // background-color: #003696;
+  color: black;
+  font-weight: 700;
+  background-color: white;
+}
+.statistics .dx-treeview-node-is-leaf.dx-treeview-node,
+.structureTreeList .dx-treeview-node-is-leaf.dx-treeview-node
+{
+  padding-left: 0px;
+}
+.statistics .dx-treeview-node-is-leaf .dx-treeview-item{
+  // padding-left: 0px !important;
+}
+.statistics .dx-treeview-item-without-checkbox .dx-treeview-item.dx-state-hover,
+.structureTreeList .dx-treeview-item-without-checkbox .dx-treeview-item.dx-state-hover
+{
+  // background-color: #1677ff !important;
+  color: black;
+  background-color: white;
+}
+
+.structureTreeList .dx-treeview-item-without-checkbox .dx-treeview-item
+{
+  border-radius: 0.5rem;
+  padding-left: 2px;
+  font-weight: 500;
+  font-size: .875rem;
+  margin: .25rem 0;
+  transition: background-color 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.statistics .dx-treeview-item-without-checkbox .dx-treeview-item{
+   border-radius: 0.5rem;
+  padding-left: 2px;
+  font-weight: 500;
+  font-size: .875rem;
+  margin: .25rem 0;
+  text-transform: uppercase;
+  transition: background-color 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.statistics .dx-treeview-item-without-checkbox.dx-state-focused > .dx-treeview-item,
+.structureTreeList .dx-treeview-item-without-checkbox.dx-state-focused > .dx-treeview-item
+{
+    // background-color: #003696;
+    // background-color: white;
+    color: black;
+    font-weight: 700;
+    background-color: white;
+}
+.statistics{
+    ::-webkit-scrollbar {
+        width: 6px;
+      }
+      
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+      }
+      
+      ::-webkit-scrollbar-thumb {
+        background: rgba(136, 136, 136, 0.445);
+        border-radius: 1rem;
+      }
+      
+      ::-webkit-scrollbar-thumb:hover {
+        background: #555;
+      }
+}
+
+.dx-treeview-toggle-item-visibility{
+  // color: #E7E6EB;
+}

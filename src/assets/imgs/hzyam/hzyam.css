@@ -1,0 +1,42 @@
+@font-face {
+    font-family: "montserrat";
+    font-style: normal;
+    font-weight: normal;
+    src: url('fonts/montserrat/Montserrat-Light.otf');
+}
+@font-face {
+    font-family: "montserratSemiBold";
+    font-style: normal;
+    font-weight: normal;
+    src: url('fonts/montserrat/Montserrat-SemiBold.otf');
+}
+
+@font-face {
+    font-family: "montserratItalic";
+    font-style: normal;
+    font-weight: normal;
+    src: url('fonts/montserrat/Montserrat-Italic.otf') format("truetype");
+}
+
+
+.hzText {
+    font-family: montserrat;
+    font-style: normal;
+}
+.hzText-bold {
+    font-family: montserratSemiBold;
+    font-style: normal;
+}
+.hz-italic {
+    font-family: montserratItalic;
+    font-style: italic;
+}
+.opacity04{
+    opacity: 0.4
+}
+
+
+.pCardHoverStyle:hover {
+    transform: scale(1.081);
+}
+

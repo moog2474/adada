@@ -1,0 +1,78 @@
+/* Modal styles */
+.modal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 100;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Modal content */
+.modal-content {
+    background-color: #fff;
+    /*margin: 10vh auto;*/
+    /*padding: 20px;*/
+    /*border: 1px solid #888;*/
+    border-radius: 10px;
+    overflow: hidden;
+    /*width: 800px;*/
+    /*height: 80vh;*/
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Modal header */
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background: #2e3092;
+}
+
+.modal-header h2, .modal-header h3 {
+    color: #ffffff;
+    margin: 0;
+}
+
+/* Modal body */
+.modal-body {
+    /*padding: 20px 0;*/
+    flex: 1;
+}
+
+/* Modal footer */
+.modal-footer {
+    padding-top: 10px;
+    text-align: right;
+}
+
+.modal-footer button {
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    background-color: #2e3092;
+    color: white;
+    cursor: pointer;
+}
+
+/* Close button */
+.close {
+    font-size: 24px;
+    cursor: pointer;
+    color: #ffffff;
+}
+
+.close:hover {
+    color: black;
+}

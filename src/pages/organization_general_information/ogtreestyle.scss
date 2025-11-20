@@ -1,0 +1,66 @@
+ul.customListUlParent {
+  font-family: 'Montserrat', sans-serif;
+  list-style-type: none;
+  display: block;
+  margin: 0;
+  padding: 0;
+  .listContainer {
+    background-color: #fff;
+  }
+}
+
+ul.customListUlChild {
+  list-style-type: none;
+  display: block;
+  margin: 1em 1em 0 0;
+  padding-left: 40px;
+  padding-bottom: 10px;
+  .listContainer {
+    background-color: #f9f9f9;
+  }
+}
+
+.listContainer {
+  margin: 0 0 15px 0;
+  border-radius: 15px;
+}
+
+.itemContainer {
+  position: relative;
+  padding: 20px;
+}
+
+.toggleContainer {
+  display: flex;
+  position: absolute;
+  top: -.9em;
+  right: 4em;
+}
+
+.lawLinkContainer {
+  display: flex;
+  position: absolute;
+  top: -.9em;
+  right: 6em;
+}
+
+.collapseImgClass {
+  border-radius: 50%;
+  background-color: #FFF;
+  color: #15186A;
+  border: 1px solid #15186A;
+  padding: 5px;
+  height: 25px;
+}
+
+.labelStyle {
+  color: #15186A;
+  font-weight: bold;
+}
+
+.budgetStyle {
+  display: flex;
+  justify-content: right;
+  align-items: center;
+}
+

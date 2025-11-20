@@ -1,0 +1,33 @@
+
+.skeleton-loading-main-context {
+    background-color: white;
+    border-radius: var(--border-radius);
+    position: absolute;
+    top: 0;
+    left: 0;
+    overflow-y: hidden;
+    overflow-x: hidden;
+    padding: 1rem;
+    z-index: 100;
+}
+
+.skeleton-loading-content {
+    overflow-y: hidden;
+    overflow-x: hidden;
+    border-radius: 0.4rem;
+    height: 2rem;
+    width: 96%;
+    margin: auto auto 1rem auto;
+    opacity: 0.6;
+    animation: skeleton-load 1s linear infinite alternate;
+}
+
+@keyframes skeleton-load {
+    0% {
+        background-color: hsl(200, 20%, 70%);
+    }
+
+    100% {
+        background-color: hsl(200, 20%, 95%);
+    }
+}

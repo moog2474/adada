@@ -1,0 +1,39 @@
+.main-div {
+    width: 100%;
+    background: #FFFFFF;
+    text-align: center;
+}
+
+.main-div img {
+    width: 80%;
+}
+
+.main-div .card-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+
+.main-div .card-text {
+    font-size: 16px;
+    margin: 20px 40px 0 40px;
+}
+
+.main-div .card-link-text {
+    text-decoration: none;
+    color: #1453b5;
+    font-size: 18px;
+}
+
+.sub-div {
+    height: 330px;
+}
+
+.card-list-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-rows: 700px;
+    grid-gap: 1rem;
+}

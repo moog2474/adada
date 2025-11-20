@@ -1,0 +1,84 @@
+.stat_back {
+    border: 1px solid #d2d2d2;
+    border-radius: 10px;
+    background-color: #fff;
+    padding: 10px;
+    margin: 5px;
+    display: flex;
+    flex-direction: column
+}
+.stat_back:hover {
+    cursor: pointer;
+}
+
+.stat_back h4 {
+    margin-bottom: 20px
+}
+
+.stat_detail {
+    display: flex;
+    align-items: center
+}
+.stat_detail.green {
+    border-top: 2px solid #60A69F;
+}
+.stat_detail.green .amount {
+    color: #60A69F;
+}
+.stat_detail.dark_green {
+    border-top: 2px solid #456C68;
+}
+.stat_detail.dark_green .amount {
+    color: #456C68;
+}
+.stat_detail.gray {
+    border-top: 2px solid #959595;
+}
+.stat_detail.gray .amount {
+    color: #959595;
+}
+.stat_detail.orange {
+    border-top: 2px solid #CFBA63;
+}
+.stat_detail.orange .amount {
+    color: #CFBA63;
+}
+.stat_detail.red {
+    border-top: 2px solid #BC897A;
+}
+.stat_detail.red .amount {
+    color: #BC897A;
+}
+.stat_detail.blue {
+    border-top: 2px solid #78B6D9;
+}
+.stat_detail.blue .amount {
+    color: #78B6D9;
+}
+.stat_detail.blue_purple {
+    border-top: 2px solid #6e7ba2;
+}
+.stat_detail.blue_purple .amount {
+    color: #6e7ba2;
+}
+.stat_detail.green1 {
+    border-top: 2px solid #638b62;
+}
+.stat_detail.green1 .amount {
+    color: #638b62;
+}
+.stat_detail .title {
+    padding: 5px;
+    flex: 1
+}
+.stat_detail .amount {
+    font-size: 20px;
+    margin: 10px
+}
+
+.proposal {
+    background-color: #e08282;
+    padding: 5px;
+    color: #ffffff;
+    font-weight: bold;
+}

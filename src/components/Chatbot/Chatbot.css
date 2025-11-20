@@ -1,0 +1,215 @@
+/* General styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.chatbot {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    /*max-width: 400px;*/
+    margin: 0 auto;
+    /*border-radius: 10px;*/
+    /*box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);*/
+    background-color: #f9f9f9;
+    overflow: hidden;
+    position: relative;
+}
+
+.chatbot.dark-mode {
+    background-color: #333;
+    color: #fff;
+}
+
+/* Chatbot Header */
+.chatbot-header {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background-color: #2e3092;
+    color: white;
+}
+
+.chatbot-avatar {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+    border-radius: 50%;
+}
+
+.dark-mode-toggle {
+    margin-left: auto;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Message bubbles */
+.messages {
+    /*flex: 1;*/
+    padding: 10px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.message {
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 20px;
+    max-width: 75%;
+    word-wrap: break-word;
+    animation: slideIn 0.3s ease-out;
+}
+
+.message ul {
+    padding-left: 15px;
+}
+
+.message p {
+    margin: 0;
+}
+
+.message .chat-table {
+    border-collapse: collapse;
+}
+
+.message .chat-table th, .message .chat-table td {
+    border: 1px solid grey;
+    padding: 3px;
+    font-size: 12px;
+}
+
+.message.user {
+    background-color: #bcbdff;
+    align-self: flex-end;
+}
+
+.message.bot {
+    background-color: #ECECEC;
+    align-self: flex-start;
+}
+
+/* Quick replies */
+.recommendations button {
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    background-color: #2e3092;
+    color: white;
+    cursor: pointer;
+}
+
+/* Tag area */
+.tag-area {
+    display: flex;
+    gap: 10px;
+    padding: 0 10px;
+    position: absolute;
+    bottom: 62px;
+}
+
+.tag-area .tag {
+    cursor: pointer;
+    padding: 5px;
+}
+
+.tag-area .tag:hover {
+    background: #f2f2f2;
+}
+
+/* Input area */
+.input-area {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #ddd;
+    background-color: #f9f9f9;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+}
+
+.input-area button {
+    padding: 10px 20px;
+    margin-left: 10px;
+    border-radius: 20px;
+    background-color: #2e3092;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Typing indicator */
+.typing-indicator {
+    display: flex;
+    align-items: center;
+}
+
+.typing-avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-right: 10px;
+    animation: bounce 0.5s infinite alternate;
+}
+
+.dot {
+    height: 10px;
+    width: 10px;
+    margin: 0 3px;
+    background-color: #999;
+    border-radius: 50%;
+    display: inline-block;
+    animation: blink 1.2s infinite both;
+}
+
+.dot:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.dot:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.dot:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes blink {
+    0% {
+        opacity: 0.5;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes bounce {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-5px);
+    }
+}

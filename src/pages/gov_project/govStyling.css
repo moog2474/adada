@@ -1,0 +1,21 @@
+
+.class123 .dx-tile-content {
+    border-radius: 15px;
+    background-color: #f1f1f1;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    
+}
+
+.class123 .dx-tile {
+    border: 0px solid red !important;
+}
+.class123 .dx-item-content:hover{
+    background-color: #c9c9c9;
+    cursor: pointer;
+}
+.class123 .dx-freespace-row {
+    height: 0px !important;
+}  
+

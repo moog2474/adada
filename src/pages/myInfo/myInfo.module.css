@@ -1,0 +1,267 @@
+/*
+    org section
+*/
+.popUp {
+    /*Хувийн мэдээлэл popup css*/
+    content: "";
+    display: flex;
+    width: 100%;
+    gap: 2em;
+}
+
+/* user section*/
+.userRow {
+    /*user section хэсгийн мөр болгож буй Css*/
+    content: "";
+    display: flex;
+    gap: 2em;
+}
+
+.right {
+    /*Хэрэглэгчийн баруун талын css */
+    float: right;
+    text-align: right;
+    width: 20%;
+}
+
+.left {
+    /*Хэрэглэгч Section ий зүүн талын css*/
+    margin-top: 3em;
+    float: left;
+    text-align: left;
+    width: 80%;
+}
+
+/*end of user section*/
+
+.row {
+    /*user section-с бусад Section-г 2 баганад хуваан мөр болгож буй css*/
+    content: "";
+    display: flex;
+    gap: 2em;
+}
+
+.columnLeft {
+    float: left;
+    text-align: left;
+    width: 50%;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.addBtnColumnLeft {
+    background-color: #EBF1FF;
+    color: #5575C2;
+    width: max-content;
+    display: flex;
+    padding: 0.2rem 0.8rem;
+    border-radius: 5px;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.addBtnColumnLeft:hover {
+    background-color: #d8e3fd;
+}
+
+.columnRight {
+    color: #333;
+    float: right;
+    text-align: right;
+    width: 50%;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.myInfoContainer {
+    display: flex;
+    flex-direction: column;
+    word-wrap: break-word !important;
+    overflow-x: visible;
+}
+
+.rightContainer {
+    grid-column: 2 / span 4;
+}
+
+.leftContainer>div {
+    font-size: 30px;
+    height: 820px;
+    grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+}
+
+.label {
+    color: #777;
+}
+
+/* .dx-field{
+    width: 100%;
+    display: flex !important;
+    flex-direction: row !important;
+} */
+
+
+.imgDiv {
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 120px;
+    z-index: -10;
+    /*background-color: #66DE93;*/
+    margin-top: -10px !important;
+    margin-left: -5px !important;
+    height: 120px;
+    border-radius: 50%;
+}
+
+/* .customImg {
+    position: absolute;
+    z-index: -1;
+    left: 4%;
+    top: 5%;
+    border-radius: 50%;
+    height: 120px;
+    width: 120px;
+    object-fit: cover;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23);
+} */
+
+.readyImg {
+    /* z-index: 0;
+    margin: 0;
+    position: absolute; */
+    width: 200px;
+    height: 120px;
+}
+
+@media only screen and (min-width: 1900px) {
+    .customImg {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+@media only screen and (max-width: 1351px) {
+    .divText {
+        width: 40% !important;
+        padding-left: 30px;
+    }
+
+    .cardHeader span {
+        margin-left: 10px;
+    }
+
+    .customImg,
+    .readyImg {
+        width: 160px;
+        height: 100px;
+    }
+}
+
+.compBody {
+    border: 2px solid #e8edf6;
+    border-radius: 1rem;
+    font-family: 'Segoe UI';
+    box-shadow: 2px 5px 5px 0px #e8edf6;
+    height: fit-content;
+    padding: 0.8rem 1.5rem;
+    margin: 1.5rem 5rem;
+}
+
+.profBody {
+    margin: 1.5rem 5rem;
+    font-family: 'Segoe UI';
+    color: #15186a;
+    padding: 0.8rem 1.5rem;
+}
+
+@media screen and (max-width: 1000px) {
+    .compBody {
+        margin: 1.5rem 2.5rem;
+    }
+
+    .profBody {
+        margin: 1.5rem 2.5rem;
+    }
+}
+
+.editPopupRow {
+    content: "";
+    display: flex;
+    gap: 3rem;
+}
+
+.editPopupRight {
+    font-weight: 600;
+    font-size: 13px;
+    width: 26%;
+    margin: 0.8em 0;
+    text-align: end;
+}
+
+.editPopupLeft {
+    color: #C5C5C5;
+    font-weight: medium;
+    font-size: 13px;
+    margin: 0.8em 0;
+    font-weight: 600;
+    text-align: start;
+    width: 60%;
+}
+
+.actionBtns {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    font-weight: 600;
+    border-radius: 2rem;
+    border: 1px solid #e8edf6;
+    font-size: 0.75rem;
+    padding: .4rem 1.5rem;
+    background: #fff;
+}
+
+.actionBtns:hover {
+    background: #e6e6e6;
+}
+
+@media only screen and (max-width: 1118px) {
+    .rightContainer {
+        grid-column: 1;
+    }
+}
+
+@media only screen and (max-width: 888px) {
+    .cardHeader {
+        text-align: center;
+        margin-right: 70px;
+        height: 80px;
+    }
+
+    .label {
+        position: relative;
+        width: 13%;
+        margin-left: 20px;
+        transform: translateY(50%);
+    }
+
+    .divText {
+        transform: translateY(-50%);
+    }
+
+    /* .customImg {
+        margin-left: 30px!important;
+    } */
+}
+
+
+.dx-fileuploader-input-container {
+    display: none;
+}
+
+.dx-popup-content-scrollable {
+ overflow: hidden; 
+}

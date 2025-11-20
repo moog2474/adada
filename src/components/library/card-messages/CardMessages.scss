@@ -1,0 +1,76 @@
+@use "../../../variables.scss" as *;
+
+.messages {
+  .input-messages {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .file-uploader {
+    .dx-fileuploader-wrapper {
+      padding: 0;
+
+      .dx-fileuploader-input-wrapper {
+        padding: 0;
+      }
+    }
+  }
+
+  .message-container {
+    display: flex;
+
+    &:nth-child(odd) {
+      flex-direction: row-reverse;
+    }
+
+    .circle {
+      width: 32px;
+      height: 32px;
+      border-radius: 16px;
+      flex-shrink: 0;
+      margin: 2px 5px;
+      font-size: 12px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .message {
+      box-shadow: 0 4px 20px 0 rgba(22, 22, 22, 0.19);
+      border: 0.5px solid black;
+      padding: 10px;
+      margin-bottom: 10px;
+
+      .message-title {
+        @include message-title();
+
+        .subject {
+          font-weight: 700;
+        }
+      }
+
+      .message-text {
+        @include message-text();
+      }
+
+      .message-file {
+        display: flex;
+        flex-direction: column;
+        gap: 2px
+      }
+
+      .file-row {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+
+        .icon {
+          cursor: pointer;
+        }
+      }
+    }
+  }
+}

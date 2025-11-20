@@ -1,0 +1,105 @@
+.header {
+    display: flex;
+    justify-content:space-between;
+    background-color: #1920fa;
+    color: white;
+    border-radius: 8px 0 0;
+}
+
+.edit:hover {
+    font-size: 50px;
+}
+
+.lawName {
+    display: flex;
+    flex-direction: row;
+}
+
+.download:hover {
+    color: #1a1a1a;
+}
+
+.download:active {
+    transform: translateY(1px);
+    box-shadow: 0 3px #777;
+}
+
+.download {
+    color: #777;
+    margin-left: 10px;
+}
+
+.submitBtn {
+    background-color: #DEE6FF;
+    border: none;
+    width: 100px;
+    height: 30px;
+    border-radius: 20px;
+    color: #fff;
+    transform: translateX(280px);
+    transition: ease-out all 100ms;
+}
+
+.submitBtn:hover {
+    transform: translate(280px, -2px);
+    background-color: #1453B5;
+}
+
+.addButton {
+    width: 80px;
+}
+
+.grid {
+    border-radius: 1.4rem;
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 5px 15px;
+}
+
+.grid div:nth-child(4) {
+    margin-top: 8px;
+    margin-right: 25px;
+}
+
+.container {
+    padding: 1.2rem;
+    display: flex;
+    /*margin-left: -40px;*/
+    flex-direction: row;
+}
+
+.container.dx-datagrid-header-panel{
+    margin-top: 8.4px;
+}
+
+.grid > div{
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.bigContainer {
+    position: relative;
+}
+
+.buttonDiss {
+    display: none;
+}
+
+.addSpan {
+    border: 1px solid #1453b5;
+    position: absolute;
+    right: 2%;
+    border-radius: 20px;
+    padding: 1px 8px 1px 8px;
+    margin-top: 10px;
+    cursor: pointer;
+    line-height: 20px!important;
+}
+
+.addSpan:hover {
+    padding: 2px 10px 2px 10px;
+    background-color: #1f80d0;
+    color: #fff;
+    border: none;
+}

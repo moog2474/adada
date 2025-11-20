@@ -1,0 +1,212 @@
+.orgs-container {
+  padding: 3rem 3rem;
+  width: 100%;
+  height: 100%;
+  gap: 2rem;
+  row-gap: 2.5rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.org-card {
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease-in-out;
+  aspect-ratio: 9/5;
+  border-radius: 0.25rem;
+  max-height: 15rem;
+}
+
+.org-card-logo {
+  position: absolute;
+  top: -2rem;
+  left: 1.2rem;
+  width: 5rem;
+  height: 5rem;
+}
+
+.org-card-logo>img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+}
+
+.org-card-bg,
+.org-card-bg>img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0.25rem;
+  z-index: -10;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.org-card-title {
+  position: absolute;
+  top: 10%;
+  right: 1rem;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  text-align: end;
+  width: 70%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.org-card:hover .org-card-title,
+.org-card:hover .org-card-text {
+  color: white;
+  transition: all 0.3s ease-in-out;
+}
+
+.org-card-text {
+  position: absolute;
+  bottom: 11%;
+  display: flex;
+  align-items: flex-end;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  overflow-y: scroll !important;
+  height: 45%;
+  width: 90%;
+  color: rgba(255, 255, 255, 0.787);
+  left: 5%;
+  font-size: 0.8rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.org-card-text>span {
+  height: 100%;
+}
+
+.org-card-text::-webkit-scrollbar,
+.org-card-stat::-webkit-scrollbar {
+  display: none !important;
+}
+
+.org-card:hover {
+  box-shadow: 0 0 7px rgba(0, 0, 0, 0.829);
+  transform: translateY(-2px);
+  /* rotateY(360deg) rotateX(360deg); 
+  transition: transform 2s cubic-bezier(0.175, 0.885, 0.32, 1.275); */
+}
+
+.org-card-stat {
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  background-color: rgba(255, 255, 255, 0.1295);
+  flex-direction: column;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  backdrop-filter: blur(3px);
+  z-index: 1;
+  overflow-y: scroll !important;
+  height: 55%;
+  width: 100%;
+  color: white;
+  font-size: 0.875rem;
+  transition: all 0.3s ease-in-out;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.org-card-stat div {
+  flex: 1;
+  display: flex;
+  padding: .125rem 1rem;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: flex-start;
+  z-index: 3;
+}
+
+
+.org-card-stat div span:last-child {
+  font-weight: 600;
+}
+
+@media only screen and (max-width: 450px) {
+  .org-card {
+    transform: translateX(5%);
+  }
+}
+
+@media only screen and (max-width: 595px) {}
+
+/* Small screen devices (600px and above) */
+@media only screen and (min-width: 600px) {
+  .org-card {
+    margin-bottom: 1.5rem;
+    width: 20rem;
+  }
+}
+
+/* Medium screen devices (768px and above) */
+@media only screen and (min-width: 1024px) {
+  .orgs-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 2.5rem;
+  }
+
+  .org-card {
+    margin-bottom: 0;
+    width: inherit;
+  }
+}
+
+/* Big screen devices (889px and above) */
+@media only screen and (max-width: 1340px) {
+  .org-card-text {
+    font-size: 0.8rem;
+  }
+}
+
+@media only screen and (min-width: 1340px) {
+  .orgs-container {
+    gap: 1.5rem;
+    row-gap: 3.5rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .org-card-title {
+    font-size: 0.8rem;
+    width: 65%;
+  }
+}
+
+@media only screen and (min-width: 1800px) {
+  .orgs-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.proposalCard {
+  overflow-y: scroll;
+}
+
+.proposalCard::-webkit-scrollbar {
+  width: 6px;
+}
+
+
+
+.proposalCard::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+
+
+.proposalCard::-webkit-scrollbar-thumb {
+  background: rgba(136, 136, 136, 0.445);
+  border-radius: 1rem;
+}
+
+
+
+.proposalCard::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}

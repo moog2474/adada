@@ -1,0 +1,64 @@
+.assist-button-class {
+    position: relative;
+    z-index: 99999999;
+}
+
+.assist-drawer {
+    position: fixed;
+    right:0;
+    top: 450px;
+}
+
+.assist-drawer-button {
+    position: absolute;
+    right: 0;
+    top:0;
+}
+
+.assistant-button-container {
+    width: 200px;
+    height: 100px;
+    box-shadow: rgba(0, 0, 0, 0.15) 0 5px 10px;
+    background-color: #fff;
+    border: 1px solid #888;
+}
+
+.assist-button {
+    border-radius: 20px;
+    border: 1px solid #1d6cc7;
+    margin: 5px;
+}
+
+.assist-button-container {
+    width: 200px;
+    height: 100px;
+    box-shadow: rgba(0, 0, 0, 0.15) 0 5px 10px;
+    background-color: #fff;
+    border: 1px solid #888;
+}
+
+.cstmBox {
+    margin: 5px;
+    padding: 10px;
+    box-shadow: 0px 1px 2px rgba(0,0,0,0.1),
+    0px 2px 4px rgba(0,0,0,0.1),
+    0px 4px 8px rgba(0,0,0,0.1),
+    0px 8px 16px rgba(0,0,0,0.1);
+}
+
+.popup {
+    max-width: 800px;
+    max-height: 900px;
+}
+
+@media screen and (max-width: 1380px) {
+    .popup .assist-button-class {
+        height: 14rem;
+    }
+}
+
+@media screen and (max-width: 830px) {
+    .popup .assist-button-class {
+        height: 5rem;
+    }
+}

@@ -1,0 +1,316 @@
+
+.budgetCalculationBox {
+    width: 170px;
+    /*height: 70px;*/
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #15186A;
+    display: flex;
+    cursor: pointer;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.budgetCalculationSelected {
+    background-color: #15186A;
+}
+
+.budgetCalculationBox span {
+    color: #15186A;
+}
+
+.budgetCalculationSelected span {
+    color: white;
+}
+
+.budgetCalculationBox span.amount {
+    font-weight: bold;
+}
+
+.budgetCalculationBox:hover {
+    background-color: #15186AAA;
+}
+
+.verticalMiddle {
+    vertical-align: middle !important;
+}
+
+.budgetCalculation {
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.budgetCalculation .budgetRow {
+    display: flex;
+    font-size: 12px;
+    gap: 10px;
+}
+
+.budgetCalculation .budgetPanel {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #EEF0F4;
+    border-radius: 10px;
+    /*gap: 10px;*/
+    flex: 1;
+}
+
+.budgetCalculation .budgetPanel.warningPanel {
+    background-color: #FFEEDF;
+    color: #F99D4B;
+    border: none;
+    width: 200px;
+    flex: none;
+}
+
+.budgetCalculation .budgetPanel .panelTitle {
+    padding: 10px;
+    border-bottom: 1px solid #EEF0F4;
+}
+
+.budgetCalculation .budgetPanel.warningPanel .panelTitle {
+    text-align: center;
+    border-bottom: none;
+}
+
+.budgetCalculation .budgetPanel .panelTitle span {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.budgetCalculation .budgetPanel.warningPanel .panelTitle span {
+    font-size: 16px;
+}
+
+.budgetCalculation .budgetPanel .panelBody {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 5px;
+    flex: 1;
+    justify-content: center;
+    color: black;
+}
+
+.budgetCalculation .budgetPanel.warningPanel .panelBody {
+    color: #F99D4B;
+    padding: 20px;
+    padding-top: 0;
+    text-align: justify;
+    display: flex;
+}
+
+.budgetCalculation .budgetPanel .panelBody .panelLabel {
+    white-space: nowrap;
+    min-width: 200px;
+    /*flex: 1;*/
+}
+
+.budgetCalculation .customTab {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.budgetCalculation .customTab .tabHeader {
+    display: flex;
+    /*gap: 5px;*/
+    /*background: lightgray;*/
+    width: 500px;
+    border: 1px solid #EEF0F4;
+    border-top-right-radius: 4px;
+    border-top-left-radius: 4px;
+    border-bottom: none;
+}
+
+.budgetCalculation .customTab .tabHeader .tabItem {
+    padding: 10px;
+    /*border-top-left-radius: 4px;*/
+    /*border-top-right-radius: 4px;*/
+    /*border: 1px solid lightgray;*/
+    background: #f7f7f7;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.budgetCalculation .customTab .tabHeader .tabItem span {
+    text-align: center;
+    font-size: 14px;
+}
+
+.budgetCalculation .customTab .tabHeader .tabItem:hover {
+    background-color: white;
+    cursor: pointer;
+}
+
+.budgetCalculation .customTab .tabHeader .tabItem.selected {
+    background-color: white;
+    font-weight: bold;
+    border-left: 1px solid #EEF0F4;
+    border-right: 1px solid #EEF0F4;
+}
+
+.budgetCalculation .customTab .tabHeader .tabItem:first-child.selected {
+    border: none;
+    border-right: 1px solid #EEF0F4;
+}
+
+.budgetCalculation .customTab .tabHeader .tabItem:last-child.selected {
+    border: none;
+    border-left: 1px solid #EEF0F4;
+}
+
+.budgetCalculation .customTab .tabBody {
+    /*padding: 10px;*/
+    border: 1px solid #EEF0F4;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+    border-top: 0;
+}
+
+.budgetCalculation .dx-popup-wrapper .dx-overlay-content {
+    border-radius: 6px !important;
+}
+
+.resultTable {
+    border: 1px solid #EEF0F4;
+    border-collapse: collapse;
+    flex: 1;
+}
+
+.resultTable tr {
+    border: 1px solid #EEF0F4;
+}
+
+.resultTable tr th {
+    border: 1px solid #ffffff;
+    padding: 10px;
+    background-color: #eef0f4;
+    /*color: #15186a;*/
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.resultTable tr td {
+    border: 1px solid #EEF0F4;
+    padding: 10px;
+    text-align: right;
+    font-weight: 500;
+}
+
+.resultTableHistory {
+    border: 1px solid #EEF0F4;
+    border-collapse: collapse;
+    flex: 1;
+}
+
+.resultTableHistory tr th {
+    border: 1px solid #ffffff;
+    padding: 5px;
+    background-color: #eef0f4;
+    color: #15186a;
+    font-size: 13px;
+}
+
+.resultTableHistory tr td {
+    border: 1px solid #eef0f4;
+    padding: 10px;
+}
+
+.budgetToggleButton {
+    border: 1px solid #eef0f4;
+    border-radius: 5px;
+    display: table;
+    border-collapse: collapse;
+    width: 250px;
+}
+
+.budgetToggleButtonItem {
+    border: 1px solid #eef0f4;
+    padding: 9px;
+    display: table-cell;
+    background: #eef0f4;
+    text-align: center;
+    font-weight: normal;
+}
+
+.budgetToggleButtonItem:hover {
+    cursor: pointer;
+    background-color: #eef0f4;
+}
+
+.budgetToggleButtonItem.selected {
+    background: #ffffff;
+    font-weight: bold;
+    text-align: center;
+}
+
+.budgetCalculationSelect .dx-item.dx-list-item {
+    margin-top: 0 !important;
+}
+
+.budgetCalculationSelect .dx-item-content.dx-list-item-content {
+    padding: 0 !important;
+}
+
+.budgetCalculationSelect .dx-popup-wrapper .dx-overlay-content {
+    border-radius: 6px !important;
+}
+
+.budgetCalculationSelect .dx-item.dx-list-item.dx-state-hover {
+    border-radius: 0 !important;
+}
+
+.budgetCalculationSelect .dx-overlay-content .dx-popup-content {
+    padding: 0 !important;
+}
+
+.budgetCalculationSelect .dx-item.dx-list-item.dx-list-item-selected, .budgetCalculationSelect .dx-list:not(.dx-list-select-decorator-enabled) .dx-list-item.dx-state-active {
+    border-radius: 0 !important;
+}
+
+.budgetCalculationSelect .dx-list:not(.dx-list-select-decorator-enabled) .dx-list-item.dx-list-item-selected {
+    color: #fff !important;
+}
+
+.budgetCalcAccordion .dx-item.dx-accordion-item.dx-accordion-item-closed {
+    height: 37px !important;
+    min-height: 37px !important;
+    border-left: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+}
+
+.budgetCalcAccordion .dx-accordion-item-title {
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.budgetCalcAccordion .dx-accordion-item-opened>.dx-accordion-item-title {
+    border-bottom: 1px solid #dddddd;
+}
+
+.budgetCalcAccordion .dx-accordion-item-title:before {
+    position: absolute;
+    inset-inline-end: 12px;
+}
+
+.budgetCalcButton {
+    background: #eef0f4;
+    padding: 3px 10px;
+    border: 1px solid #fff;
+    color: #15186a;
+    font-size: 12px;
+}
+
+.budgetCalcButton:hover {
+    cursor: pointer;
+}
+
+.budgetCalcButton:disabled {
+    color: gray;
+    cursor: default;
+}

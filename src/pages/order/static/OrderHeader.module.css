@@ -1,0 +1,40 @@
+.backgroundImg {
+    height: 6rem;
+    background-image: url("../../../assets/imgs/header-banner.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    text-decoration: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.backgroundImg::before {
+    content: '';
+    position: absolute;
+    left: 1rem;
+    top: 1rem;
+    height: 4rem;
+    width: 4rem;
+    /*background-image: url("../../../assets/imgs/govLogo.png");*/
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.alignSelfLeft {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.firstSpan {
+    font-size: 28px;
+    color: #062553;
+}
+
+.govSpan {
+    font-weight: bold;
+}

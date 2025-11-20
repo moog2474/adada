@@ -1,0 +1,113 @@
+[33m084f0062[m[33m ([m[1;36mHEAD -> [m[1;32mstaging[m[33m)[m HEAD@{0}: merge origin/staging: Fast-forward
+[33m34a7984f[m HEAD@{1}: commit: improved the text
+[33m9c7d18f6[m HEAD@{2}: merge origin/staging: Fast-forward
+[33m1d8c15a6[m HEAD@{3}: merge origin/staging: Fast-forward
+[33m4f0a6bee[m HEAD@{4}: merge origin/staging: Fast-forward
+[33mee3cb3a8[m HEAD@{5}: commit: improved for city
+[33m64996226[m HEAD@{6}: commit: improved for city
+[33medfe8154[m HEAD@{7}: merge origin/staging: Fast-forward
+[33m6ba7b7fb[m HEAD@{8}: commit: improved for city
+[33m9beca166[m HEAD@{9}: merge origin/staging: Fast-forward
+[33m7d0571a1[m HEAD@{10}: merge origin/staging: Fast-forward
+[33m20525147[m HEAD@{11}: merge origin/staging: Fast-forward
+[33mdd2dcb98[m HEAD@{12}: merge origin/staging: Fast-forward
+[33m2244ea1f[m HEAD@{13}: merge origin/staging: Fast-forward
+[33m7605d55e[m HEAD@{14}: merge origin/staging: Fast-forward
+[33m642ac5c2[m HEAD@{15}: merge origin/staging: Fast-forward
+[33m1569f083[m HEAD@{16}: merge origin/staging: Fast-forward
+[33mec7deb9c[m HEAD@{17}: merge origin/staging: Fast-forward
+[33m57087f17[m HEAD@{18}: merge origin/staging: Fast-forward
+[33ma6ab8a88[m HEAD@{19}: commit: improved
+[33m9d3901a5[m HEAD@{20}: merge origin/staging: Fast-forward
+[33md08a4ba5[m HEAD@{21}: merge origin/staging: Fast-forward
+[33mb3d33785[m HEAD@{22}: merge origin/staging: Fast-forward
+[33m722f2eef[m HEAD@{23}: merge origin/staging: Fast-forward
+[33md715d0c0[m HEAD@{24}: merge origin/staging: Fast-forward
+[33mcda4a0bf[m HEAD@{25}: merge origin/staging: Fast-forward
+[33m68f956c9[m HEAD@{26}: merge origin/staging: Fast-forward
+[33m21a85880[m HEAD@{27}: merge origin/staging: Fast-forward
+[33m0f34f7f2[m HEAD@{28}: merge origin/staging: Fast-forward
+[33ma7d649ce[m HEAD@{29}: commit: improved
+[33mfde0c63a[m HEAD@{30}: merge origin/staging: Fast-forward
+[33m4bd0a132[m HEAD@{31}: commit: improved
+[33m8f0c6fe8[m HEAD@{32}: merge origin/staging: Fast-forward
+[33m1852002d[m HEAD@{33}: merge origin/staging: Fast-forward
+[33m5d20f47d[m HEAD@{34}: commit: improved
+[33mcf919cfa[m HEAD@{35}: merge origin/staging: Fast-forward
+[33m7122ae6a[m HEAD@{36}: commit: improved
+[33m7c4ce91b[m HEAD@{37}: commit: improved
+[33m1dbb8bc9[m HEAD@{38}: merge origin/staging: Fast-forward
+[33mae62aed6[m HEAD@{39}: merge origin/staging: Fast-forward
+[33m547f894f[m HEAD@{40}: commit: improved
+[33m19dbabf4[m HEAD@{41}: commit: improved
+[33me7b50f80[m HEAD@{42}: commit: improved
+[33m397fa195[m HEAD@{43}: merge origin/staging: Fast-forward
+[33m12a4d9e8[m HEAD@{44}: merge origin/staging: Fast-forward
+[33m99fddf00[m HEAD@{45}: merge origin/staging: Fast-forward
+[33mf8164ef9[m HEAD@{46}: merge origin/staging: Fast-forward
+[33m91ad2e02[m HEAD@{47}: merge origin/staging: Fast-forward
+[33m8f1a560f[m HEAD@{48}: merge origin/staging: Fast-forward
+[33m444eb2f4[m HEAD@{49}: commit: improved
+[33mbc77fd51[m HEAD@{50}: commit: improved
+[33m4d6fd135[m HEAD@{51}: commit: improved
+[33mcda0b2af[m HEAD@{52}: merge origin/staging: Fast-forward
+[33mf1cadf6c[m HEAD@{53}: commit: improved
+[33m845fef1a[m HEAD@{54}: merge origin/staging: Fast-forward
+[33m30db85db[m HEAD@{55}: merge origin/staging: Fast-forward
+[33ma4939e81[m HEAD@{56}: commit: improved
+[33mef17caac[m HEAD@{57}: merge origin/staging: Fast-forward
+[33m17cf5951[m HEAD@{58}: merge origin/staging: Fast-forward
+[33mf94fdf91[m HEAD@{59}: merge origin/staging: Fast-forward
+[33mc824fa63[m HEAD@{60}: commit: improved
+[33mc4804aa5[m HEAD@{61}: merge origin/staging: Fast-forward
+[33m4afddda6[m HEAD@{62}: commit: improved
+[33mbfe4efc3[m HEAD@{63}: merge origin/staging: Fast-forward
+[33m81d561f2[m HEAD@{64}: commit: improved
+[33m1244244d[m HEAD@{65}: commit: improved
+[33m2bf592ef[m HEAD@{66}: merge origin/staging: Fast-forward
+[33m2fde3680[m HEAD@{67}: merge origin/staging: Fast-forward
+[33mdd6a0ef9[m HEAD@{68}: merge origin/staging: Fast-forward
+[33md2cf030b[m HEAD@{69}: commit: improved
+[33m3fa9b0ff[m HEAD@{70}: merge origin/staging: Fast-forward
+[33m1a2d5605[m HEAD@{71}: commit: improved
+[33m277c3cc5[m HEAD@{72}: merge origin/staging: Fast-forward
+[33m9bc2f029[m HEAD@{73}: commit: improved
+[33m8cf4819e[m HEAD@{74}: merge origin/staging: Fast-forward
+[33mcbe13fd8[m HEAD@{75}: commit: improved
+[33m430ad924[m HEAD@{76}: merge origin/staging: Fast-forward
+[33m47f9e119[m HEAD@{77}: commit: improved
+[33mdbc05afd[m HEAD@{78}: commit: improved
+[33mc95d11f4[m HEAD@{79}: commit: chart table improved
+[33m24c8435a[m HEAD@{80}: commit: improved
+[33m02664023[m HEAD@{81}: merge origin/staging: Fast-forward
+[33mb715d420[m HEAD@{82}: merge origin/staging: Fast-forward
+[33m86f06aa4[m HEAD@{83}: merge origin/staging: Fast-forward
+[33mba9b5f31[m HEAD@{84}: merge origin/staging: Fast-forward
+[33mf6ad05b3[m HEAD@{85}: merge origin/staging: Fast-forward
+[33m73a88dea[m HEAD@{86}: merge origin/staging: Fast-forward
+[33ma77e9a73[m HEAD@{87}: merge origin/staging: Fast-forward
+[33m909dca1a[m HEAD@{88}: merge origin/staging: Fast-forward
+[33m8c49a30c[m HEAD@{89}: commit: improved
+[33m9f623f46[m HEAD@{90}: commit: improved
+[33m06b66dbe[m HEAD@{91}: commit: improved
+[33m1b2b122d[m HEAD@{92}: commit: improved
+[33m9beba04f[m HEAD@{93}: commit: improved
+[33med8178a2[m HEAD@{94}: merge origin/staging: Fast-forward
+[33mfafa76d7[m HEAD@{95}: merge origin/staging: Fast-forward
+[33mcf9b2742[m HEAD@{96}: merge origin/staging: Fast-forward
+[33m0027e35b[m HEAD@{97}: merge origin/staging: Fast-forward
+[33md5028074[m HEAD@{98}: commit: improved
+[33m61b7cd9a[m HEAD@{99}: merge origin/staging: Fast-forward
+[33mec11f013[m HEAD@{100}: commit: improved
+[33m2628786e[m HEAD@{101}: merge origin/staging: Fast-forward
+[33mae2fd2e9[m HEAD@{102}: merge origin/staging: Fast-forward
+[33m30b95790[m HEAD@{103}: commit: improved
+[33mb8f4dc1c[m HEAD@{104}: commit: improved
+[33m4c161bab[m HEAD@{105}: merge origin/staging: Fast-forward
+[33m1c3811f8[m HEAD@{106}: merge origin/staging: Fast-forward
+[33m2b525fc2[m HEAD@{107}: merge origin/staging: Fast-forward
+[33m81c6390e[m HEAD@{108}: merge origin/staging: Fast-forward
+[33me54b9b2f[m HEAD@{109}: merge origin/staging: Fast-forward
+[33m0ef59954[m HEAD@{110}: merge origin/staging: Fast-forward
+[33m98daa9aa[m HEAD@{111}: merge origin/staging: Fast-forward
+[33m2a9049fc[m HEAD@{112}: merge origin/staging: Fast-forward

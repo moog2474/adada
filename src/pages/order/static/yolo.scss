@@ -1,0 +1,40 @@
+
+
+.lawList {
+  padding: 10px;
+  .dx-scrollable-wrapper {
+    .dx-scrollable-container {
+      .dx-scrollable-content {
+        .dx-scrollview-content {
+          .dx-item {
+            &.dx-list-item {
+              &.dx-list-item-selected {
+                color: #333;
+                border-radius: 0px !important;
+                box-shadow: none !important;
+                border-left: 3px solid #004596 !important;
+                background: rgba(0,0,0,0) !important;
+              }
+              &.dx-state-hover {
+                color: #004596 !important;
+                border-radius: 0px !important;
+                background: rgba(0,0,0,0) !important;
+              }
+              &.dx-state-focused {
+                &.dx-state-active {
+                  background: #004596 !important;
+                  border-radius: 0px !important;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+
+.lawDataGrid {
+  padding: 10px;
+}

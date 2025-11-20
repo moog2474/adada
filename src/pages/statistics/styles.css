@@ -1,0 +1,76 @@
+.card-main-context-grid {
+    background-color: white;
+    width: 94%;
+    display: grid;
+    margin-left: 1rem;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+    padding: 1.2rem 0 1.2rem 1.2rem;
+    border-radius: 0.3rem;
+}
+
+.documents {
+    margin-bottom: 1rem;
+    background-color: #1453b5;
+    color: white;
+    /*border: 2px solid white;*/
+    transition: all 0.3s;
+    height: max-content;
+    border-radius: 0.3rem;
+    cursor: pointer;
+    padding: 0.5rem 0.8rem;
+    display: flex;
+    align-items: center;
+}
+
+.activeButton {
+    background-color: white;
+    border: 1px solid #1453b5;
+    color: #1453b5;
+    font-weight: 600;
+}
+
+@media screen and (min-width: 1040px) {
+    .activeButton {
+        transform: translateX(1rem);
+    }
+
+    .activeButton:after {
+        content: '';
+        height: 0;
+        width: 0;
+        transform: translateX(0.65rem);
+        margin-left: auto;
+        border-top: 0.4rem solid transparent;
+        border-bottom: 0.4rem solid transparent;
+        border-left: 0.6rem solid #1453b5;
+    }
+
+    .activeButton:before {
+        content: '';
+        height: 0.4rem;
+        width: 0.4rem;
+        position: absolute;
+        background-color: #1453b5;
+        border-radius: 50%;
+        transform: translateX(-2rem);
+    }
+}
+
+.documents:hover {
+    transform: translateX(1rem);
+}
+
+.doc-name {
+    height: auto;
+    background-color: white;
+    border-radius: 0.4rem;
+    color: #1453b5;
+    text-align: center;
+}
+
+.filter-component {
+    width: 92%;
+    margin: 1.4rem auto auto 2rem;
+    text-align: center;
+}

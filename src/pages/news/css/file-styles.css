@@ -1,0 +1,58 @@
+
+:root {
+    --fileComponent-morph-background: rgba(255,255,255,0.1);
+    --fileComponent-morph-blur: blur(20px);
+    --fileComponent-morph-border: 1px solid rgba(255,255,255,0.1);
+    --fileComponent-border-radius: 0.4rem;
+}
+
+.file-component-container {
+    background-color: #FFF;
+    position: relative;
+    border-radius: var(--fileComponent-border-radius);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: all 400ms;
+}
+
+.law-component-image-container {
+    padding: 0.4rem;
+}
+
+.file-component-glass {
+    height: 2.8rem;
+    width: 100%;
+    padding: 0 0.3rem 0 0;
+    overflow: hidden;
+    position: absolute;
+    bottom: 0;
+    border-radius: var(--fileComponent-border-radius) var(--fileComponent-border-radius);
+    background: var(--glass-morph-background);
+    -webkit-backdrop-filter: var(--glass-morph-blur);
+    backdrop-filter: var(--glass-morph-blur);
+    border: var(--glass-morph-border);
+    transition: all 400ms;
+    opacity: 0.8;
+}
+
+.file-component-glass::after {
+    content: 'Дэлгэрэнгүй';
+    font-size: 11px;
+    color: #1453b5;
+    padding: 0.3rem;
+    border-radius: 0.3rem;
+    background-color: #FFFAF0;
+    position: absolute;
+    bottom: 0.2rem;
+    right: 1rem;
+    opacity: 0;
+    transition: all 400ms;
+}
+
+
+.file-component-container:hover .file-component-glass {
+    height: 9.2rem;
+    opacity: 1;
+}
+

@@ -1,0 +1,268 @@
+@use "../../variables.scss" as *;
+@use "sass:math";
+
+.view-wrapper-calendar {
+  position: relative;
+  flex-direction: column;
+  display: flex;
+  height: inherit;
+  padding: 0 var(--page-padding);
+  margin: -5px;
+  background: #f8f9fa;
+
+  .calendar-content {
+    display: flex;
+    height: inherit;
+    gap: 16px;
+    margin: 10px;
+    padding-top: var(--content-padding);
+    padding-bottom: var(--theme-padding);
+
+    .left-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--theme-padding);
+
+      .buttons {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        gap: 16px;
+        margin-top: 8px;
+        padding: 0 var(--theme-padding);
+        background-color: #f8f9fa;
+
+        .dx-button {
+          margin-bottom: 10px;
+          border-radius: 10px;
+          font-weight: 500;
+        }
+      }
+
+      .calendar {
+        align-self: center;
+        width: 100%;
+        padding: var(--theme-padding) 0;
+
+        .dx-button-mode-outlined {
+          border: none;
+        }
+      }
+
+      .dx-calendar {
+        width: var(--calendar-width);
+        background: #f8f9fa;
+      }
+    }
+
+    .main-content {
+      flex: 1;
+      height: inherit;
+      border: 1px grey;
+      border-radius: 8px;
+    }
+  }
+
+  .dx-scheduler-appointment-content {
+    color: #333;
+  }
+
+  .dx-scheduler-agenda .dx-scheduler-appointment-recurrence-icon {
+    color: #333;
+  }
+
+  .dx-scheduler-header {
+    border: none;
+  }
+
+  .dx-scheduler-work-space {
+    border-radius: 0 0 8px 8px;
+  }
+}
+
+.dx-tooltip-wrapper>.dx-popup-normal {
+  background-color: var(--base-bg) !important;
+  color: var(--base-text-color) !important;
+  border-radius: 8px !important;
+  filter: drop-shadow(0 4px 24px rgba(0, 0, 0, 0.24));
+}
+
+.dx-toolbar-items-container {
+  background-color: #fff;
+}
+
+.dx-scheduler-header .dx-toolbar .dx-toolbar-items-container {
+  background-color: #f8f9fa;
+}
+
+.dx-popup-buttons {
+  display: flex;
+  justify-content: end;
+
+  .dx-button {
+    color: #03a9f4;
+    text-transform: uppercase;
+    font-weight: 700;
+    transition: all 0.2s ease;
+  }
+
+  .dx-button:hover {
+    background-color: #e0f5ff;
+  }
+
+  .dx-button:active {
+    background-color: #9bddfc;
+  }
+}
+
+.scheduler {
+  .dx-item.dx-list-item {
+    margin: 0 !important;
+  }
+
+  .dx-list:not(.dx-list-select-decorator-enabled) .dx-list-item.dx-list-item-selected {
+    background-color: transparent !important;
+    color: black !important;
+    box-shadow: none !important;
+  }
+
+  .dx-list:not(.dx-list-select-decorator-enabled) .dx-list-item.dx-list-item-selected .dx-list-item-icon::before,
+  .dx-list:not(.dx-list-select-decorator-enabled) .dx-list-item.dx-list-item-selected .list-item-text {
+    color: #333;
+  }
+
+  .dx-scheduler-all-day-panel .dx-scheduler-appointment {
+    height: fit-content !important;
+  }
+
+  .dx-scheduler-appointment-reduced-icon {
+    top: 0% !important;
+  }
+
+  .dx-scheduler-navigator-previous {
+    // border: none;
+    background-color: #f8f9fa;
+  }
+
+  .dx-scheduler-navigator-next {
+    // border: none;
+    background-color: #f8f9fa;
+  }
+
+  .dx-scheduler-navigator-caption {
+    // border: none;
+    background-color: #f8f9fa;
+  }
+
+  .dx-scheduler-header .dx-toolbar .dx-toolbar-item-content {
+    padding: 0px;
+  }
+}
+
+.dx-scheduler-appointment-popup .dx-toolbar-after {
+  display: flex !important;
+  flex-direction: row-reverse !important;
+  gap: 10px !important;
+}
+
+.dx-popup-wrapper.dx-scheduler-appointment-tooltip-wrapper .dx-popup-content .dx-list-item,
+.dx-scheduler-overlay-panel .dx-popup-content .dx-list-item {
+  width: 500px;
+}
+
+.dx-popup-wrapper.dx-scheduler-appointment-tooltip-wrapper .dx-popup-content .dx-list-item .dx-list-item-content,
+.dx-scheduler-overlay-panel .dx-popup-content .dx-list-item .dx-list-item-content {
+  padding: 0px;
+  pointer-events: none !important
+}
+
+.dx-scheduler-work-space-month .dx-scheduler-date-table-cell {
+  height: 100px;
+  max-height: 200px !important;
+
+  .dx-scheduler-appointment {
+    height: fit-content !important;
+  }
+}
+
+.dx-scheduler-header-panel-empty-cell {
+  width: 80px !important;
+}
+
+.dx-scheduler-time-panel {
+  width: 80px !important;
+}
+
+.dx-scheduler-all-day-title {
+  width: 80px !important;
+}
+
+.dx-scheduler-time-panel-cell.dx-scheduler-time-panel-current-time-cell {
+  color: #03a9f4;
+}
+
+.dx-scheduler-time-panel-cell.dx-scheduler-time-panel-current-time-cell::before {
+  width: 1px;
+  background-color: #03a9f4;
+}
+
+.dx-scheduler-date-time-indicator {
+  background-color: #03a9f4;
+  position: absolute;
+  pointer-events: none;
+  -webkit-box-shadow: 0 1px 0 0 rgba(255, 255, 255, .1);
+  box-shadow: 0 1px 0 0 rgba(255, 255, 255, .1);
+}
+
+.dx-scheduler-date-time-indicator::before {
+  font-size: 30px;
+  color: #03a9f4;
+  position: absolute;
+  z-index: 1000;
+  margin-top: -14px;
+  margin-left: -12px;
+  text-shadow: rgba(255, 255, 255, .1) 1px 0 0;
+}
+
+.dx-scheduler-work-space-day .dx-scheduler-date-time-indicator,
+.dx-scheduler-work-space-week .dx-scheduler-date-time-indicator,
+.dx-scheduler-work-space-work-week .dx-scheduler-date-time-indicator {
+  margin-left: 80px;
+  height: 2px;
+}
+
+.dx-scheduler-small .dx-scheduler-work-space-day .dx-scheduler-date-time-indicator,
+.dx-scheduler-small .dx-scheduler-work-space-week .dx-scheduler-date-time-indicator,
+.dx-scheduler-small .dx-scheduler-work-space-work-week .dx-scheduler-date-time-indicator {
+  margin-left: 80px;
+}
+
+.dx-scheduler-date-table-current-date .dx-scheduler-date-table-cell-text {
+  color: #03a9f4;
+}
+
+.dx-scheduler-date-table-cell-text {
+  margin-left: 8px;
+  place-self: start;
+}
+
+.dx-scheduler-appointment-collector {
+  place-self: end;
+  top: 0;
+  margin-right: 8px;
+  width: max-content !important;
+}
+
+.file-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 10px 14px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  cursor: pointer;
+  margin-top: 10px;
+}

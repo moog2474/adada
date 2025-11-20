@@ -1,0 +1,41 @@
+
+
+.law-main-layout {
+    /*padding: 1.6rem;*/
+    /*height: 46rem;*/
+    margin-top: 10px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.law-inner-main-layout {
+    padding: 1.6rem;
+    background-color: #FFFFFF;
+    border-radius: 1rem;
+    min-height: 20rem;
+}
+
+.law-files-grid {
+    display: grid;
+    /*grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));*/
+    grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.grid-small-row {
+    grid-auto-rows: 190px;
+}
+
+.grid-big-row {
+    grid-auto-rows: 230px;
+}
+
+.law-form {
+    padding: 30px;
+}
+
+.law-form .dx-texteditor-container {
+    border: 0.1px solid #dedddd;
+}
+

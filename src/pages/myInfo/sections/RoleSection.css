@@ -1,0 +1,126 @@
+/*Нууц үг солих үед гарч ирэх анхааруулга мэдэгдлийн style*/
+.simpleItem .dx-invalid-message-content {
+    background-color: transparent !important;
+    font-size: 1px;
+    font-family: 'Montserrat';
+    -webkit-text-fill-color: red;
+    border: 0;
+    transform: translate(0, 1.7rem) !important;
+}
+
+.myInfo-password {
+    padding: 0 1rem;
+}
+
+.simpleItem .dx-button-has-text .dx-button-content {
+    padding: 0;
+}
+
+.simpleItem {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Montserrat';
+    gap: .5rem;
+    margin-bottom: 1rem;
+}
+
+.simpleItem .dx-field-item-required-mark {
+    display: none;
+}
+
+.simpleItem .dx-button-has-text .dx-button-content .dx-button-text {
+    font-family: 14px;
+}
+
+.RoleHeader .dx-button-has-text .dx-button-content {
+    padding: 0;
+}
+
+/*OrgSection css*/
+.uploadPicture .dx-fileuploader-input-container {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.simpleItemInput .dx-field-item-required-mark {
+    display: none;
+}
+
+.simpleItemInput-email .dx-field-item-required-mark {
+    display: none;
+}
+
+.simpleItemInput-email {
+    margin-top: 1em;
+    text-align: right;
+    font-weight: bold;
+    width: 80%;
+    gap: 2rem;
+    margin-left: 5rem;
+    font-size: 13px;
+}
+
+.simpleItemInput {
+    text-align: right;
+    font-weight: bold;
+    width: 80%;
+    gap: 2rem;
+    font-size: 13px;
+    margin-left: 2.5rem;
+}
+
+.simpleItemInput-email .dx-texteditor-container .dx-texteditor-input-container .dx-texteditor-input {
+    /*input хэсгийн css*/
+    font-family: 'montserrat';
+    font-weight: 600;
+    width: 100%;
+    margin-left: 1em;
+}
+
+.simpleItemInput .dx-texteditor-container .dx-texteditor-input-container .dx-texteditor-input {
+    /*input хэсгийн css*/
+    font-family: 'montserrat';
+    font-weight: 600;
+    width: 100%;
+    margin-left: 1em;
+}
+
+/*Button-ний padding арилгасан*/
+.simpleForm .dx-button-has-text .dx-button-content {
+    padding: 0;
+}
+
+.dx-popup-content-scrollable {
+    overflow: hidden !important; 
+}
+
+.inputDiv {
+    border-radius: .35rem;
+    border: 1px solid #e8eaeb; 
+    padding: .5rem;
+    width: 60%;
+}
+
+.inputDiv input{
+    width: 90%;
+}
+
+.inputDiv:hover {
+    border-color: rgba(20, 82, 180, 0.3)
+}
+
+.passwordInput {
+    border: transparent;
+    font-size: 0.8rem; 
+    outline: none;
+}
+
+.inputDiv button {
+    float: right;
+    border: none;
+    background-color: transparent;
+    width: 20px;
+    height: 20px;
+    outline: none;
+}

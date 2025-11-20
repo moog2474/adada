@@ -1,0 +1,98 @@
+.dx-pivotgrid-area td {
+    color: #2E4765 !important;
+}
+
+.dx-pivotgrid .dx-area-description-cell {
+    background-color: white !important;
+}
+
+.dx-datagrid-headers {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+}
+
+.dx-grandtotal {
+    background-color: white !important;
+}
+
+.dx-pivotgrid .dx-total {
+    background-color: rgba(249, 249, 249, .85);
+}
+
+.dx-pivotgrid .dx-area-tree-view td.dx-white-space-column {
+    background-color: rgba(249, 249, 249, .85);
+}
+
+.ministryButton {
+    position: fixed;
+    z-index: 100000;
+    right: 1.6%;
+    bottom: 10%;
+    height: 4.3rem;
+    width: 4.3rem;
+    cursor: pointer;
+
+}
+
+.mainBudgerSource .banner {
+    width: 100%;
+    height: 100%;
+}
+
+.mainBudgerSource .banner>img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+}
+
+.ministryButton>img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: 0.3s ease-in-out;
+}
+
+.ministryButton>img:hover {
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.293);
+    transform: translateY(-2px);
+    transition: 0.3s ease-in-out;
+}
+
+.dx-datagrid-headers {
+    color: #2E4765;
+    font-weight: 600;
+}
+
+.dx-datagrid-summary-item {
+    color: #2E4765;
+    font-weight: 700;
+}
+
+.updatedBudget .dx-visibility-change-handler {
+    display: flex;
+}
+
+.budgetTuswiinTusul .dx-datagrid {
+    color: #2e4765 !important;
+    padding: 10px;
+    /* font-size: 11px; */
+}
+
+.budgetoffervacancy .dx-datagrid {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.updatedBudget .dx-pivotgrid {
+    font-family: 'Montserrat', sans-serif !important;
+    font-weight: 700;
+}
+
+.updatedBudget .dx-grandtotal {
+    font-size: 12px;
+    color: #2e4765aa !important;
+}

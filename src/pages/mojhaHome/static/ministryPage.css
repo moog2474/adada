@@ -1,0 +1,45 @@
+@import url('https://cdn.jsdelivr.net/npm/lightgallery@2.4.0/css/lightgallery.css');
+@import url('https://cdn.jsdelivr.net/npm/lightgallery@2.4.0/css/lg-zoom.css');
+@import url('https://cdn.jsdelivr.net/npm/lightgallery@2.4.0/css/lg-video.css');
+
+.lg-next,
+.lg-prev {
+    z-index: 9080;
+}
+
+.lg-toolbar {
+    z-index: 9082;
+}
+
+.lg-sub-html {
+    z-index: 9080;
+}
+
+.lg-outer {
+    z-index: 9050;
+}
+
+.lg-outer .lg-item.lg-current {
+    z-index: 9060;
+}
+
+.lg-backdrop {
+    z-index: 9040;
+}
+
+.lg-inline .lg-backdrop {
+    z-index: 9001;
+}
+
+.lg-inline .lg-outer {
+    z-index: 9002;
+}
+
+.lg-components {
+    z-index: 9080;
+}
+
+.popup {
+    max-width: 800px;
+    max-height: 900px;
+}

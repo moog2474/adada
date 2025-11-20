@@ -1,0 +1,83 @@
+@use "../../variables.scss" as *;
+
+.view.crm-task-list {
+  width: 100%;
+  display: contents;
+
+  .view-wrapper-content-list {
+    position: relative;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    flex-direction: row;
+
+    .view-wrapper-task-list {
+      padding: 10px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+
+      .dx-toolbar.toolbar-common {
+        padding: 10px 0;
+
+        .toolbar-header {
+          @include header();
+        }
+      }
+
+      .planning-grid,
+      .kanban,
+      .gantt {
+        display: flex;
+        flex-grow: 1;
+        flex-direction: column;
+      }
+
+      .planning-grid {
+        &>.dx-datagrid {
+          min-height: 100%;
+        }
+      }
+
+      .dx-tabs {
+        border: none;
+        text-transform: uppercase;
+        font-size: 13px;
+      }
+
+      // .dx-tabs .dx-tab {
+      //   border: none !important;
+      //   box-shadow: none;
+      //   padding: 8px 16px;
+      //   font-weight: 500;
+      //   transition: all 0.2s ease;
+      //   background-color: #fff;
+      //   width: 100px;
+      // }
+
+      // /* Active tab styling */
+      // .dx-tabs .dx-tab.dx-tab-selected {
+      //   &.dx-tab-selected::before {
+      //     background-color: #03a9f4;
+      //     bottom: 0;
+      //     content: "";
+      //     height: 2px;
+      //     left: 0;
+      //     position: absolute;
+      //     right: 0;
+      //     width: 100%;
+      //   }
+      // }
+
+      // .dx-tabs .dx-tab.dx-tab-selected .dx-tab-text-span {
+      //   color: #03a9f4 !important;
+      // }
+
+      // .dx-tabs .dx-tab:hover {
+      //   background-color: #caf0f8;
+      // }
+
+    }
+  }
+}

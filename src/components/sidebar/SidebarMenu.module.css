@@ -1,0 +1,145 @@
+.bigLink {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    padding-left:15px;
+    margin: 10px 10px 10px 20px;
+    font-size: 13px;
+   /* background: #F1F1F1;*/
+    /*border-radius: 12px;*/
+    transition: all 100ms ease-in-out;
+    height: 45px;
+    /*max-width: 16rem;*/
+}
+
+.silver {
+    /*background-color: #7C8DDF;*/
+}
+
+.withMargin {
+    margin: 0 0 15px 3rem;
+}
+
+.noMargin {
+    margin: 3px 0 0 3rem;
+}
+
+.bigLinkMini {
+    color: black;
+    position: absolute;
+    top: 45%;
+    transform: translateY(-50%)
+}
+
+.bigLink:hover {
+    cursor: pointer;
+}
+
+.subLink {
+    margin: 5px 20px 5px 40px;
+    border-radius: 10px;
+    height: 35px;
+    padding-left: 2rem;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    font-size: 1px;
+    color: #2c2c2c!important;
+    -webkit-user-select: none; /* Safari */
+    -moz-user-select: none; /* Firefox */
+    -ms-user-select: none; /* IE10+/Edge */
+    user-select: none; /* Standard */
+}
+
+
+.underDev::after {
+  content: 'Beta';
+  font-weight: bold;
+  font-size: 11px;
+  float: right;
+  position: absolute;
+  right: 10px;
+  color: white;
+  background-color: rgb(245, 90, 90);
+  padding: 2.5px 8px;
+  border-radius: 8px;
+  }
+  
+
+.bigLinkImg {
+    /*width: fit-content;*/
+    height: 20px  ;
+    width: 20px;
+    /*transform:translate(-3px, -10px);
+    position: absolute;*/
+}
+.bigLinkImgMargin {
+    height: 20px  ;
+    width: 20px;
+    margin: 0 0 15px 0rem;
+}
+.visible {
+    visibility: visible;
+    opacity: 1;
+    max-height: 1000px;
+}
+
+.invisible {
+    visibility: hidden;
+    max-height: 0;
+    height: 0;
+    opacity: 0;
+}
+
+.colorinvisible {
+    /*color: #2542CA;*/
+}
+
+.subContainer {
+    transition: all 100ms ease-out;
+    padding-bottom: 1rem;
+}
+
+.customIconStyle {
+    color: #241A49;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20%;
+    /* border-left: 2px solid rgba(128, 128, 128, 0.213); */
+}
+
+.subLink:hover {
+    /*background: #ebf0ff;*/
+    color: #241A49!important;
+    font-weight: bold;
+    cursor: pointer;
+    /*color: #000!important;*/
+}
+
+.hideUnit {
+    display: none;
+}
+
+.showUnit {
+    display: block;
+}
+
+.mainIcon {
+    margin-left: 2.1rem;
+    padding-top: 2rem;
+    font-size: 1.1rem;
+}
+
+.soloIcon {
+    height: 50px;
+}
+
+.bigLinkContainer {
+    font-size: 1.1rem;
+    position: relative;
+    margin-top: 3.5px;
+    margin-left: -.3rem;
+}

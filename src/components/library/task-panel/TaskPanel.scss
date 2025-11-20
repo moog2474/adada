@@ -1,0 +1,173 @@
+@use "../../../variables.scss" as *;
+
+#contact-panel {
+  --contact-side-panel-width: 550px;
+  z-index: 99999;
+}
+
+.screen-x-small #contact-panel {
+  --contact-side-panel-width: 100vw;
+}
+
+.panel {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: calc(-1 * var(--contact-side-panel-width));
+  background: #fff;
+  transition: right 400ms;
+  max-height: inherit;
+
+
+  .embedded.dx-viewport & {
+    top: 0;
+  }
+
+  &.open {
+    right: 0;
+    box-shadow: 0 0 6px 0 rgba(0, 0, 0, 0.04), 0 4px 4px 0 rgba(0, 0, 0, 0.12);
+  }
+
+  &.pin {
+    position: absolute;
+    transition: none;
+    box-shadow: -2px 0 22px rgba(0, 0, 0, 0.25);
+    &.open {
+      top: 0;
+      position: relative;
+    }
+  }
+
+  .dx-layout-manager.dx-layout-manager-one-col .dx-item.dx-box-item {
+    .dx-single-column-item-content .contact-fields-group {
+      padding-top: 20px;
+    }
+  }
+
+  .photo-row .dx-item>.dx-item-content>.dx-item:first-child {
+    max-width: 144px;
+  }
+
+  .data-wrapper {
+    height: 100%;
+    width: 550px;
+    padding-bottom: 50px;
+    overflow: hidden;
+
+    
+    .panel-toolbar {
+      padding: 5px 16px;
+    }
+
+    .panel-scroll {
+      height: calc(100vh - 200px);
+    }
+
+    .data-part {
+      padding: 16px;
+
+      &.border {
+        border-bottom: 1px solid #DEDEDE;
+      }
+
+      &-toolbar {
+        // padding: 10px 16px;
+        margin-bottom: 24px;
+
+        .dx-toolbar-after .dx-button {
+          min-width: 90px;
+        }
+      }
+    }
+
+
+    .contact-name {
+      font-weight: bold;
+      margin-right: 8px;
+    }
+
+    .opportunities {
+      padding: 0 0 10px 0;
+      background-color: transparent;
+    }
+
+    .dx-accordion {
+      .dx-accordion-item-title {
+        vertical-align: middle;
+        padding-right: 10px;
+        display: flex;
+        align-items: center;
+      }
+
+      .by-span {
+        display: none;
+      }
+    }
+    .ant-progress-text {
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .files {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+      .title{
+        font-weight: 500;
+      }
+    }
+
+    .file-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #f8f9fa;
+      border-radius: 8px;
+      padding: 10px 14px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      cursor: pointer;
+    }
+
+    .file-card:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .file-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .file-icon {
+      font-size: 20px;
+      color: #007bff;
+    }
+
+    .file-name {
+      font-weight: 500;
+      color: #333;
+      word-break: break-word;
+    }
+
+    .file-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .file-action-btn {
+      background: none;
+      border: none;
+      color: #555;
+      cursor: pointer;
+      transition: color 0.2s;
+    }
+
+    .file-action-btn:hover {
+      color: #d9534f;
+      /* red tint for delete, or adjust per action */
+    }
+  }
+}

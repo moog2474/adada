@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;900&display=swap');
+
+.container {
+    height: 85.5vh;
+    background-image: linear-gradient(to right bottom, rgba(255, 255, 255, 0.3), rgba(6, 10, 35, 0.6)),url("../assets/imgs/under-development.png");
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 80vh);
+}
+
+.mini-container {
+    position: absolute;
+    top: 40%;
+    left: 55%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.header {
+    color: #fff;
+    text-tranform: uppercase;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.header-main {
+    font-size: 70px;
+    font-weight: 400;
+    letter-spacing: 28px;
+    display: block;
+    animation-name: moveInLeft;
+    animation-duration: 700ms;
+    animation-timing-function: ease-out;
+}
+
+.header-sub {
+    font-size: 40px;
+    font-weight: 200;
+    letter-spacing: 10px;
+    display: block;
+    animation: moveInRight 700ms ease-out;
+}
+@keyframes moveInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+
+    80% {
+        transform: translateX(3px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate(0);
+    }
+}
+
+@keyframes moveInBottom {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate(0);
+    }
+}
+
+@keyframes moveInRight {
+    0% {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+
+    80% {
+        transform: translateX(-3px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate(0);
+    }
+}
+
+.btn:link,
+.btn:visited {
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 13px 40px;
+    display: inline-block;
+    border-radius: 100px;
+    transition: all 100ms;
+    letter-spacing: 3px;
+    font-weight: 500;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    /*color: #1453BC!important;*/
+    color: #000!important;
+}
+
+.btn:active {
+    transform: translateY(0px);
+}
+
+.btnWhite {
+    background-color: #fff;
+    color: #777!important;
+}
+
+.btnAnimated {
+    animation: moveInBottom 400ms ease-out 500ms;
+    animation-fill-mode: backwards;
+}

@@ -1,0 +1,158 @@
+.ministryList{
+    width: 100%;
+    margin: 0;
+    height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    flex: 1;
+}
+.ministryList .grid-container{
+    width: 100%;
+
+    display: grid;
+    min-height: 0;
+    min-width: 0;  
+    grid-template-columns:repeat(2, minmax(0, 1fr));
+    justify-content: space-evenly;
+    row-gap: 1rem;
+    padding: 2rem;
+}
+.ministryList .banner{
+    width: 100%;
+    height: 100%;
+
+}
+.ministryList .banner >img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem; */
+
+}
+.ministryList .grid-item{
+    width: 30vw;
+    height: 95%;
+    transform: translateX(5%);
+ 
+    display: flex;
+
+    margin: auto;
+ 
+}
+.ministryList .grid-item-logo{
+    width: 2.5rem;
+    height: auto;
+    padding: .25rem;
+    /* background-color: #341d88; */
+}
+.ministryList .grid-item-logo >img{
+    width: 100%;
+    height: 100%;
+    object-fit: scale-down;
+ 
+
+}
+.ministryList .grid-item-text{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: .5rem;
+    align-items: flex-start;
+    /* background: linear-gradient(90deg, #C5FBD0, white); */
+    /* background-color: #EEEEEE; */
+    padding: 1.5rem;
+    /* border-radius: 1rem; */
+}
+
+.ministryList .grid-item-text >h4{
+    color: #160B3D;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+    font-weight: 700;
+    padding: .35rem 0;
+}
+.ministryList .grid-item-text >p{
+    font-size: .8rem;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    color: rgb(50,50,50) !important;
+    transition: all 0.3s ease-in-out;
+}
+.ministryList .grid-item:hover{
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.295);
+    cursor: pointer;
+}
+.ministryList .grid-item:hover .grid-item-text >p{
+    color: rgba(0, 0, 0, 1) !important; 
+    transition: all 0.3s ease-in-out;
+}
+/* .ministryList .title{
+    width: 80%;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    color: #160b3d72;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+}
+.ministryList .title .active{
+    color: #160B3D;
+}
+.ministryList .title >span:hover{
+    cursor: pointer;
+    color: #341d88;
+}
+.ministryList .seperator{
+    width: 90%;
+    height: 2px;
+    background-color: #EEEEEE;
+    margin-top: 1rem;
+} */
+.ministryList .grid-item-logo-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 1.25rem;
+    background-color: #0B1F80;
+}
+.ministryList .title-container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ministryList .title{
+    width: 85%;
+    padding-bottom: 1rem;
+    border-bottom:2px solid #C7C7C7;
+}
+.ministryList .title-texts{
+    display: flex;
+    flex-direction: row;
+    margin-left: 10%;
+    gap: 1.5rem;
+    font-size: 1.2rem;
+}
+.ministryList .underline.active{
+    background-color: #FED800;
+}
+.ministryList .underline{
+    height: 4px;
+    width: 100%;
+}
+.ministryList .title-text{
+    padding-bottom: .25rem;
+    font-weight: 600;
+    color: #C7C7C7;
+    cursor: pointer;
+}
+.title-text.active{
+  color: black;
+  font-weight: 700;
+}

@@ -1,0 +1,56 @@
+@use "../../../variables.scss" as *;
+
+.form-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-checklist-title {
+  font-weight: 600;
+  margin-bottom: 2px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+
+  .item{
+    display: flex;
+    gap: 5px;
+    align-items: baseline;
+    
+    b{
+      font-size: 1rem;
+    }
+  }
+}
+
+.form-checklist-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  .dx-checkbox {
+    flex-shrink: 0;
+  }
+
+  .dx-texteditor {
+    flex: 1;
+  }
+}
+
+.form-checklist-item.add-item .dx-texteditor-input {
+  color: gray;
+  font-style: italic;
+}
+
+.form-checklist-item .dx-checkbox-icon {
+  // color: #4caf50;
+  border-color: #c6c9ca;
+  font-size: 16px;
+  border-radius: 50%;
+}
+
+.complete .dx-progressbar-range {
+  background-color: green;
+}

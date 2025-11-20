@@ -1,0 +1,32 @@
+.opengov-title {
+  /*width: 100%;*/
+  height: 100%;
+  position: absolute;
+  top: 30%;
+  left: 40%;
+}
+
+.banner-style{
+  color: "transparent";
+  text-indent: "-100vw";
+  width: "100%";
+  height: "100%";
+  top: 0;
+  left: 0;
+  border-top-left-radius: "1rem";
+  border-top-right-radius: "1rem";
+  object-fit: 'cover';
+}
+
+.align-self-left {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.topHeaderContacts {
+  align-items: center;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+}

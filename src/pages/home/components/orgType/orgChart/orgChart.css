@@ -1,0 +1,182 @@
+.svg-btn {
+    fill: #F3F3F3;
+}
+
+.svg-btn1 {
+    color: #F3F3F3;
+}
+
+.svg-btn123 {
+    fill: #F3F3F3;
+}
+
+.svg-btn:hover rect {
+    fill: #95bdde;
+    cursor: pointer;
+}
+
+/*[lcn='hr-team']>rect {*/
+/*    fill: #FFCA28;*/
+/*}*/
+
+[lcn='main-team']>rect {
+    fill: #387FD1;
+    stroke-width: 1;
+    stroke: #dddddd;
+}
+
+[lcn='main-team']>text {
+    /*fill: #000000;*/
+}
+
+.main-team>rect {
+    fill: #f2f2f2;
+    fill-opacity: 0;
+    stroke-width: 1;
+    stroke: #aaaaaa;
+}
+
+.main-team>text {
+    fill: #000000;
+}
+
+.boc-edit-form.main-team-person .boc-edit-form-header,
+.boc-edit-form.main-team-person .boc-img-button{
+    background-color: #387FD1 !important;
+}
+
+[lcn='sales-team']>rect {
+    fill: #816EE6;
+    stroke-width: 1;
+    stroke: #dddddd;
+}
+
+[lcn='sales-team']>text {
+    /*fill: #000000;*/
+}
+
+.sales-team>rect {
+    fill: #f2f2f2;
+    fill-opacity: 0;
+    stroke-width: 1;
+    stroke: #aaaaaa;
+}
+
+.sales-team>text {
+    fill: #000000;
+}
+
+.boc-edit-form.sales-team-person .boc-edit-form-header,
+.boc-edit-form.sales-team-person .boc-img-button{
+    background-color: #816EE6 !important;
+}
+
+/*.boc-edit-form.sales-team-person .boc-edit-form-header .boc-edit-form-title {*/
+/*    color: #000000*/
+/*}*/
+
+[lcn='top-management']>rect {
+    fill: #1020ff;
+    stroke-width: 0;
+}
+
+[lcn='top-management']>text {
+    /*fill: #000000;*/
+}
+
+.top-management>rect {
+    fill: #f2f2f2;
+    /*stroke-width: 0;*/
+    fill-opacity: 0;
+    stroke-width: 1;
+    ry: 20px;
+    rx: 20px;
+    stroke: #aaaaaa;
+}
+
+.top-management>text {
+    fill: #000000;
+}
+
+.boc-edit-form.top-management-person .boc-edit-form-header,
+.boc-edit-form.top-management-person .boc-img-button{
+    background-color: #1020ff !important;
+}
+
+.boc-edit-form .boc-edit-form-header .boc-edit-form-avatar img {
+    object-fit: cover;
+}
+
+/*[lcn='top-management']>text {*/
+/*    fill: #64A5DF;*/
+/*}*/
+
+[lcn='top-management']>text,
+.assistant>text {
+    fill: #ffffff;
+}
+
+[lcn='top-management'] circle,
+[lcn='assistant'] {
+    fill: #aeaeae;
+}
+
+.assistant>rect {
+    fill: #ffffff;
+}
+
+.assistant [data-ctrl-n-menu-id]>circle {
+    fill: #aeaeae;
+}
+
+/*.top-management>rect {*/
+/*    !*fill: #F2F2F2;*!*/
+/*    !*rx: 50px;*!*/
+/*    !*ry: 50px;*!*/
+/*    stroke-width: 0;*/
+/*}*/
+
+/*.it-team>rect {*/
+/*    fill: #b4ffff;*/
+/*}*/
+
+/*.it-team>text {*/
+/*    fill: #039BE5;*/
+/*}*/
+
+/*.it-team>[data-ctrl-n-menu-id] line {*/
+/*    stroke: #039BE5;*/
+/*}*/
+
+/*.it-team>g>.ripple {*/
+/*    fill: #00efef;*/
+/*}*/
+
+/*.hr-team>rect {*/
+/*    fill: #fff5d8;*/
+/*}*/
+
+/*.hr-team>text {*/
+/*    fill: #ecaf00;*/
+/*}*/
+
+/*.hr-team>[data-ctrl-n-menu-id] line {*/
+/*    stroke: #ecaf00;*/
+/*}*/
+
+/*.hr-team>g>.ripple {*/
+/*    fill: #ecaf00;*/
+/*}*/
+
+
+
+
+
+/*.sales-team>[data-ctrl-n-menu-id] line {*/
+/*    stroke: #aaaaaa;*/
+/*}*/
+
+/*.sales-team>g>.ripple {*/
+/*    fill: #FFFFFF;*/
+/*}*/
+

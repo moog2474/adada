@@ -1,0 +1,25 @@
+.form .button {
+    position: absolute;
+    color: #545bfa;
+    left: 50%;
+    top: 83%;
+    transform: translateX(-50%);
+    font-size: 0.9rem;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.form .button:hover {
+    color: #074ab7;
+    transition: ease-out 100ms;
+    background-color: #c6cbfd;
+}
+
+.star {
+    color: red;
+}
+
+.label {
+    color: #1a1a1a;
+    padding-left: 60px;
+}
